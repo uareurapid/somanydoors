@@ -23,6 +23,7 @@ GameObject:
   - component: {fileID: 61816486501880802}
   - component: {fileID: 114936807014213612}
   - component: {fileID: 114411395987499296}
+  - component: {fileID: 114566880234401292}
   m_Layer: 0
   m_Name: bullet_projectile
   m_TagString: Untagged
@@ -90,6 +91,30 @@ MonoBehaviour:
   ProjectileIsFacingRight: 1
   InitialInvulnerabilityDuration: 0
   DamageOwner: 0
+--- !u!114 &114566880234401292
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1480468812584446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f89834dec6d6146fea01f42f1feb451c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  swapInterval: 0.35
+  sprites:
+  - {fileID: 21300000, guid: a082554937dc641ccaca0ed22d5842b4, type: 3}
+  - {fileID: 21300002, guid: a082554937dc641ccaca0ed22d5842b4, type: 3}
+  - {fileID: 21300000, guid: a082554937dc641ccaca0ed22d5842b4, type: 3}
+  - {fileID: 21300000, guid: a082554937dc641ccaca0ed22d5842b4, type: 3}
+  - {fileID: 21300000, guid: a082554937dc641ccaca0ed22d5842b4, type: 3}
+  canSwap: 1
+  swapDelay: 0
+  maxSwaps: 0
+  repeatCycleAfterDelay: 0
+  isController: 0
+  controllerSwitchDelay: 0.5
 --- !u!114 &114936807014213612
 MonoBehaviour:
   m_ObjectHideFlags: 1

@@ -277,7 +277,8 @@ namespace MoreMountains.CorgiEngine
 			MMEventManager.TriggerEvent(new MMCharacterEvent(_character, MMCharacterEventTypes.Jump));
 
 			// we start our sounds
-			PlayAbilityStartSfx();
+			//TODO modified because it was too low --> PlayAbilityStartSfx();
+			SoundEffectsHelper.Instance.PlayJumpSound();
 
 			if (NumberOfJumpsLeft!=NumberOfJumps)
 			{

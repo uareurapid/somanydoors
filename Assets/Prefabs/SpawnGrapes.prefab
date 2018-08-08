@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1764915329870374}
+  m_IsPrefabParent: 1
+--- !u!1 &1764915329870374
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 4250485654780480}
+  - component: {fileID: 114430817672779762}
+  m_Layer: 0
+  m_Name: SpawnGrapes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4250485654780480
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1764915329870374}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114430817672779762
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1764915329870374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cebde274b15664c11b57d347bf1e6b11, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spawnTime: 5
+  spawnDelay: 2
+  initialSpawnTime: 5
+  initialSpawnDelay: 2
+  enemies:
+  - {fileID: 1310126409494130, guid: b6270143052f140e3a98b43b2663a11b, type: 2}
+  canAcceptAdditions: 0
+  spawnedParent: {fileID: 0}
+  spawnReferencePoint: {fileID: 0}
+  yDistanceToReferencePoint: 0
+  thumbnails: []
+  canSpawn: 0
+  spawnOnlyIfVisible: 0
+  spawnOnlyIfInVisible: 0
+  spawnAtStart: 0
+  zIndex: 0
+  isClockSpawner: 0
+  isHealthSpawner: 0
+  maxSpawningSpeedIncreaseTimes: 4
+  maxSpawnsSameTime: 1
+  minSpawnsSameTime: 1
+  marginUp: 5
+  marginDown: 15
+  marginLeft: 10
+  marginRight: 10
+  maxSpawns: 20
+  maxSpawnsInScene: 20
+  cameraFollowSpawned: 0
+  affectedByIncreaseFactor: 0
+  increaseSpeedFactor: 1.5
+  increaseSpawningFactor: 1.5

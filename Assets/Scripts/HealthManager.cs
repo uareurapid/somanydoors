@@ -9,7 +9,7 @@ public class HealthManager : MonoBehaviour {
 	public UnityEngine.UI.Image life;
 	public UnityEngine.UI.Text numLifesText;
 	public UnityEngine.UI.Text numDeathsText;
-	public GameObject UICamera;
+	public GameObject SecondaryUICamera;
 
 	private const int MAX_NUM_LIFES = 3;
 	public int numLifes = 3;
@@ -21,7 +21,9 @@ public class HealthManager : MonoBehaviour {
 	// Use this for initialization
 	void Start () {
 		numLifes = MAX_NUM_LIFES;
-		ReviveAllLifes();
+		//ReviveAllLifes();
+		UpdateNumLifes();
+		UpdateNumDeaths();
 	}
 
 	void Awake()
@@ -34,6 +36,11 @@ public class HealthManager : MonoBehaviour {
 			instance = this;
 		}
 		
+	}
+
+	void UpdateNumDeaths() {
+		int numDeaths =  PlayerPrefs.GetInt("NUM_DEATHS", 0);
+		numDeathsText.text = string.Format("x {0}", numDeaths);
 	}
 
 	public void WakeUpFromTheDeaths() {
@@ -61,7 +68,7 @@ public class HealthManager : MonoBehaviour {
 			isDying = true;
 		}
 
-		UpdateCounter();
+		UpdateNumLifes();
 		numDeathsText.text = string.Format("x {0}", numDeaths);
 	}
 
@@ -69,7 +76,7 @@ public class HealthManager : MonoBehaviour {
 		return numLifes > 0;
 	}
 
-	void UpdateCounter() {
+	void UpdateNumLifes() {
 		numLifesText.text = string.Format("x {0}", numLifes);
 	}
 
@@ -77,21 +84,20 @@ public class HealthManager : MonoBehaviour {
 		if(numLifes < MAX_NUM_LIFES) {
 			numLifes += 1;
 		}
-		UpdateCounter();
+		UpdateNumLifes();
 		
 	}
 
 	public void ReviveAllLifes() {
 		numLifes = MAX_NUM_LIFES;
-		UpdateCounter();
-		UICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Get Ready!";
-		int numDeaths =  PlayerPrefs.GetInt("NUM_DEATHS", 0);
-		numDeathsText.text = string.Format("x {0}", numDeaths);
+		UpdateNumLifes();
+		SecondaryUICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Get Ready!";
+		UpdateNumDeaths();
 	}
 
 	public void TakeOAllLifes() {
 		numLifes = 0;
-		UpdateCounter();
+		UpdateNumLifes();
 
 	}
 	
@@ -115,7 +121,7 @@ public class HealthManager : MonoBehaviour {
 
 	public void ShowGameOver(){
 		//UICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Game Over!";
-		StartCoroutine(OpenOutAndShowMenu(3.0f));
+		StartCoroutine(OpenOutAndShowMenu(2.0f));
 	}
 
 	IEnumerator OpenOutAndShowMenu(float wait) {

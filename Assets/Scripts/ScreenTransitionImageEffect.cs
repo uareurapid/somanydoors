@@ -24,6 +24,8 @@ public class ScreenTransitionImageEffect : MonoBehaviour
     private Material m_Material;
     private bool m_maskInvert;
 
+	public float speedFactor = 1.0f;
+
 	public bool startClosed = false;
 
 	private bool isDone = true;
@@ -107,7 +109,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 		maskValue = 0.0f;
 		UICameraElements.SetActive(false);
 		SecondaryUIElements.SetActive(false);
-		StartCoroutine(ResetGameElements());
+		//StartCoroutine(ResetGameElements());
 
 		
 	}
@@ -122,8 +124,8 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 		SecondaryUIElements.SetActive(false);
 	}
 
-	IEnumerator ResetGameElements() {
-		yield return new WaitForSeconds(1.0f);
+	/*IEnumerator*/ void ResetGameElements() {
+		//yield return new WaitForSeconds(1.0f);
 		//only do this when when are closing in, otherwise we see elements going to their original positions
 		LevelManager.Instance.ResetAllBehaviours();
 	}
@@ -134,7 +136,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 			if(startClosed && isOpening) {
 
 				if(maskValue > 0f) {
-					maskValue -= 0.5f * Time.fixedDeltaTime;
+					maskValue -= 0.5f * Time.fixedDeltaTime * speedFactor;
 				}
 				else {
 					isDone = true;
@@ -146,11 +148,14 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 			else if(isClosing) {
 				UICameraElements.SetActive(false);
 				if(maskValue < 1f) {
-					maskValue += 0.5f * Time.fixedDeltaTime;
+					maskValue += 0.5f * Time.fixedDeltaTime * speedFactor;
 				}
 				else {
 					isDone = true;
+					ResetGameElements(); //reset while i´m not seeing them re-positioning on screen
 					maskValue = 1f;
+					Debug.Log("DO IT NOW####################");
+					SecondaryUIElements.GetComponentInChildren<UnityEngine.UI.Text>().text = "Get Ready!";
 					SecondaryUIElements.SetActive(true);
 					if(LevelManager.Instance.isPlayerStillAlive()) {
 						LevelManager.Instance.RespawnPlayer();

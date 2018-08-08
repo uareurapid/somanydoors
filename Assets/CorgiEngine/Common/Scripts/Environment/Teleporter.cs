@@ -167,7 +167,10 @@ namespace MoreMountains.CorgiEngine
 			}
 
 			//TODO
-			_player.setOnTeleportation(false);
+			if(_player != null) {
+				_player.setOnTeleportation(false);
+			}
+			
 		}
 
 	    /// <summary>

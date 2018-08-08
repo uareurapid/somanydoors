@@ -27,7 +27,7 @@ public class SoundEffectsHelper : MonoBehaviour
 	public AudioClip landingSound;
 	public AudioClip flipTimeSound;
 	public AudioClip successSound;
-	public AudioClip sloganMovieSound;
+	public AudioClip moveUISound;
 	public AudioClip teleportSound;
 
 	public AudioClip openGoodDoorSound;
@@ -104,9 +104,9 @@ public class SoundEffectsHelper : MonoBehaviour
 		MakeSound(burstBubbleSound);
 	}
 
-	public void PlayMovieSloganSound()
+	public void PlayMovieUISound()
 	{
-		MakeSound(sloganMovieSound);
+		MakeSound(moveUISound);
 	}
 
 	public void PlayBounceSound()
@@ -228,8 +228,8 @@ public class SoundEffectsHelper : MonoBehaviour
 	public void MakeSound(AudioClip originalClip)
 	{
 		//play at the camera position, otherwise you cannot hear it
-		audioSource.PlayOneShot(originalClip,1.0f);
-		//AudioSource.PlayClipAtPoint(originalClip,Camera.main.transform.position, 1.0f);
+		//audioSource.PlayOneShot(originalClip,1.0f);
+		AudioSource.PlayClipAtPoint(originalClip,Camera.main.transform.position, 1.0f);
 	}
 
 	//initialization

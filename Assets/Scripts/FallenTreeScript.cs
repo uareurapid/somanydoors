@@ -20,6 +20,7 @@ public class FallenTreeScript : MonoBehaviour {
 	//we count (decrease) vivibility counter and only apply the delay when reach 0
 	public int visibilityCounter = 0;
 
+	public bool detachFromParent = true;
 	public bool autoDestroy = true;
 	private bool isFalling = false;
 	// Use this for initialization
@@ -85,8 +86,13 @@ public class FallenTreeScript : MonoBehaviour {
 	//also public to allow calls from other objects
 	public void StartFalling() {
 
+
 		if(!isFalling) {
 			isFalling = true;
+
+			if(transform.parent != null && detachFromParent) {
+				transform.parent = null;
+			}
 			AudioSource audio = GetComponent<AudioSource> ();
 			if (audio != null && !audio.isPlaying ) {
 				audio.Play();
@@ -107,9 +113,9 @@ public class FallenTreeScript : MonoBehaviour {
 			}
 
 			//check if any collider needs to be enabled, only when fall starts
-			PolygonCollider2D collider = GetComponent<PolygonCollider2D>();
-			if(collider!=null && collider.enabled==false) {
-			  collider.enabled = true;
+			Collider2D colliderAttach = GetComponent<Collider2D>();
+			if(colliderAttach!=null && colliderAttach.enabled==false) {
+			  colliderAttach.enabled = true;
 			}
 		}
 

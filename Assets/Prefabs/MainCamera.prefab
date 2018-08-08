@@ -55,7 +55,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.60784316, g: 0.7372549, b: 0.05882353, a: 1}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 1}
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
@@ -129,6 +129,7 @@ MonoBehaviour:
   maskColor: {r: 0, g: 0, b: 0, a: 1}
   maskTexture: {fileID: 2800000, guid: f9841c521c43e4d998f247e335feffd5, type: 3}
   maskInvert: 0
+  speedFactor: 1
   startClosed: 1
   UICameraElements: {fileID: 0}
   SecondaryUIElements: {fileID: 0}
@@ -146,7 +147,8 @@ MonoBehaviour:
   shakeAmount: 0.035
   shake: 0
   fallAfterShake: 0
-  forHowLong: 0.5
+  forHowLong: 1.5
+  shakeDelay: 0
 --- !u!124 &124814942649788788
 Behaviour:
   m_ObjectHideFlags: 1

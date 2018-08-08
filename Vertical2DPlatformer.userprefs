@@ -1,26 +1,20 @@
 ﻿<Properties StartupConfiguration="{C6725D26-BEEF-7C39-EB52-335CCC31AA5C}|Unit Tests">
   <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="MonoDevelop.Default" />
-  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/HealthManager.cs">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/CorgiEngine/MMTools/Automation/AutoRotate.cs">
     <Files>
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/LevelManager.cs" Line="163" Column="1" />
-      <File FileName="Assets/Scripts/FallenTreeScript.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/ResetAnimationOneShoot.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/SpecialEffectsHelper.cs" Line="31" Column="33" />
-      <File FileName="Assets/Scripts/SpriteShadow.cs" Line="27" Column="44" />
-      <File FileName="Assets/Scripts/SoundEffectsHelper.cs" Line="228" Column="14" />
-      <File FileName="Assets/Scripts/ObjectActivator.cs" Line="141" Column="33" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Environment/Jumper.cs" Line="27" Column="50" />
-      <File FileName="Assets/Scripts/ResetableAnimation.cs" Line="47" Column="4" />
-      <File FileName="Assets/Scripts/VanishingObject.cs" Line="87" Column="32" />
-      <File FileName="Assets/Scripts/AnimationTrigger.cs" Line="81" Column="20" />
-      <File FileName="Assets/Scripts/Door.cs" Line="27" Column="18" />
-      <File FileName="Assets/Scripts/ParticleSortingLayer.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/SortingLayer.cs" Line="19" Column="37" />
-      <File FileName="Assets/Scripts/ShakeScript.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/BackAndForthScript.cs" Line="13" Column="27" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Agents/Damage/KillPlayerOnTouch.cs" Line="34" Column="32" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/GUI/GUIManager.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/HealthManager.cs" Line="73" Column="56" />
+      <File FileName="Assets/Scripts/PlantShootScript.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/SwapSpriteScript.cs" Line="1" Column="1" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/LevelManager.cs" Line="106" Column="61" />
+      <File FileName="Assets/Scripts/ShootScript.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/ExplosionForce.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/Explodable.cs" Line="37" Column="30" />
+      <File FileName="Assets/Scripts/ObjectActivator.cs" Line="120" Column="22" />
+      <File FileName="Assets/Scripts/ResetablePosition.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/ResetBehaviourScript.cs" Line="9" Column="2" />
+      <File FileName="Assets/Scripts/ControllerScript.cs" Line="7" Column="2" />
+      <File FileName="Assets/Scripts/SpecialEffectsHelper.cs" Line="372" Column="17" />
+      <File FileName="Assets/Scripts/Door.cs" Line="78" Column="56" />
+      <File FileName="Assets/CorgiEngine/MMTools/Automation/AutoRotate.cs" Line="7" Column="2" />
     </Files>
   </MonoDevelop.Ide.Workbench>
   <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />

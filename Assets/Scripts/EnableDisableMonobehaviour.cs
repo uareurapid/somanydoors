@@ -22,6 +22,8 @@ public class EnableDisableMonobehaviour : MonoBehaviour, ResetBehaviourScript {
 	void Start () {
 	  isEnabled = (behaviour!=null && behaviour.enabled);
 	  originalStatus = isEnabled;
+
+		Debug.Log("is ENABLED: -----> " + isEnabled + " this->" + gameObject.name);
 	  //we wanto to reset the MonoBehaviour to the original status as well 
 	  //the monobehaviour script must the the 1st on the list if the object has multiple scripts attached
 	  LevelManager.Instance.AddResetableBehaviourObject(this);
@@ -62,14 +64,18 @@ public class EnableDisableMonobehaviour : MonoBehaviour, ResetBehaviourScript {
 
 
 	void OnTriggerEnter2D(Collider2D other) {
+Debug.Log("FUCK ME OnTriggerEnter2D THIS IS THE ONE " + other.gameObject.tag);
         if(other.gameObject.CompareTag(collisionTag)) {
+			Debug.Log("FUCK ME OnTriggerEnter2D THIS IS THE ONE " + other.gameObject.tag);
 			PerformEnterActions();
         }
 
     }
 
 	void OnCollisionEnter2D(Collision2D other) {
+Debug.Log("FUCK ME OnCollisionEnter2D THIS IS THE ONE " + other.gameObject.tag);
         if(other.gameObject.CompareTag(collisionTag)) {
+			Debug.Log("FUCK ME OnCollisionEnter2D THIS IS THE ONE " + other.gameObject.tag);
 			PerformEnterActions();
         }
     }

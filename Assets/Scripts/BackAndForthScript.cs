@@ -12,6 +12,7 @@ public class BackAndForthScript : MonoBehaviour {
 	private Vector3 startPosition;
 	private Vector2 movement;
 
+	private bool isChangingDirection = false;
 	// Use this for initialization
 	void Start () {
 		body = GetComponent<Rigidbody2D>();
@@ -21,10 +22,8 @@ public class BackAndForthScript : MonoBehaviour {
 	// Update is called once per frame
 	void Update () {
 		Vector3 currentPosition =  Camera.main.WorldToScreenPoint (transform.position);
-		//movement = speed * direction of the movement
-		movement = new Vector2(speed.x * direction.x, speed.y * direction.y);
-
-		if(Mathf.Abs(currentPosition.y - startPosition.y) > distance) {
+		if(Mathf.Abs(currentPosition.y - startPosition.y) >= distance) {
+			isChangingDirection = true;
 			ChangeDirection();
 		}
 	}
@@ -32,16 +31,26 @@ public class BackAndForthScript : MonoBehaviour {
 
 	void ChangeDirection(){
 		
+		direction *= -1;
 		if(flip) {
 			GetComponent<SpriteRenderer>().flipY = !GetComponent<SpriteRenderer>().flipY;
 		}
-		direction *= -1;
 		startPosition = Camera.main.WorldToScreenPoint (transform.position);
+		isChangingDirection = false;
 	}
 
 	void FixedUpdate()
 	{
-		body.velocity = movement;
+		//movement = speed * direction of the movement
+		movement = new Vector2(speed.x * direction.x, speed.y * direction.y);
+		if(!isChangingDirection) {
+			body.velocity = movement;
+		}
+		else {
+			//no movement while chaning direction
+			body.velocity = Vector2.zero;
+		}
+		
 		
 	}
 }

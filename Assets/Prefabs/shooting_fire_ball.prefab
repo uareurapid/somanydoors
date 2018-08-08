@@ -25,7 +25,7 @@ GameObject:
   - component: {fileID: 114550473147290766}
   - component: {fileID: 50816543950466318}
   - component: {fileID: 61838995134581928}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: shooting_fire_ball
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -135,6 +135,7 @@ MonoBehaviour:
   canSwap: 1
   swapDelay: 0
   maxSwaps: 0
+  repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
 --- !u!212 &212553559392733594
@@ -168,9 +169,9 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingLayerID: 1795597123
+  m_SortingLayer: 4
+  m_SortingOrder: 2
   m_Sprite: {fileID: 21300000, guid: 3ab53cf39bc8d4de189a9d49be172d62, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

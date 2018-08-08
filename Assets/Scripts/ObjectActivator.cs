@@ -27,6 +27,7 @@ public class ObjectActivator : MonoBehaviour {
 
 	public bool onlyEnableAnimation = false;
 
+	public bool onlyMakeShake = false;
 	//the collider object tag we are listening for 
 	public string colliderObjectTag = "Player";
 	// Use this for initialization
@@ -48,18 +49,33 @@ public class ObjectActivator : MonoBehaviour {
 
 	void PerformEnterActions()
 	{
+
 	  foreach(GameObject obj in objectsToActivate) {
 
             if(obj!=null) {
 
-              /*if(onlyStartMovement) {
+			 if(enableEnemyScript) {
+				KillPlayerOnTouch obst =obj.GetComponent<KillPlayerOnTouch>();
+                if(obst!=null) {
+                  obst.enabled = true;
+                } 
+              }
+
+              if(onlyStartMovement) {
                 PathMovement mov = obj.GetComponent<PathMovement>();
                 if(mov!=null) {
-                  //mov.stopMovement = false;
+					mov.enabled = true;
                 }
               }
 
-              if(enableEnemyScript) {
+			  if(onlyMakeShake) {
+					ShakeScript shake = obj.GetComponent<ShakeScript>();
+					if(shake!=null) {
+						shake.StartShaking();
+					}
+			  }
+
+              /*if(enableEnemyScript) {
 				//GiveDamageToPlayer obst =obj.GetComponent<GiveDamageToPlayer>();
                 //if(obst!=null) {
                 //  obst.enabled = true;
@@ -75,22 +91,35 @@ public class ObjectActivator : MonoBehaviour {
 
 			  if(onlyActivate) {
                 obj.SetActive(true);
+				if(obj.GetComponent<ParticleSystem>()!=null) {
+					//for particles need to call play
+					obj.GetComponent<ParticleSystem>().Play();
+				}
               }
 
               if(enableGravityScale) {
+
+				//stop iterating the path
+				PathMovement path = obj.GetComponent<PathMovement>();
+				if(path!=null) {
+					path.DisableMovement();
+				}
+
                 Rigidbody2D body = obj.GetComponent<Rigidbody2D>();
                 if(body!=null) {
                   body.gravityScale = 1f;
 					Debug.Log("ENABLE gravity scale: make door fall");
                 }
+
+				
               }
 
 			 if(makeExplode) {
-				//Explodable explodable =	obj.GetComponent<Explodable>();
-				/*if (explodable != null) {
+				Explodable explodable =	obj.GetComponent<Explodable>();
+				if (explodable != null) {
 						explodable.Explode();
 				}
-				else {
+				/*else {
 					//normal blow away
 					
 					GameObject scripts = GameObject.FindGameObjectWithTag("Scripts");
@@ -189,6 +218,7 @@ public class ObjectActivator : MonoBehaviour {
 	}
 
 	void OnTriggerEnter2D(Collider2D other) {
+		Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
         if(other.gameObject.CompareTag(colliderObjectTag)) {
 			PrepareEnterActions();
         }
@@ -196,6 +226,7 @@ public class ObjectActivator : MonoBehaviour {
     }
 
 	void OnCollisionEnter2D(Collision2D other) {
+		Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
         if(other.gameObject.CompareTag(colliderObjectTag)) {
 			PrepareEnterActions();
         }

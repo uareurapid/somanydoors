@@ -27,6 +27,9 @@ namespace SoManyDoors
 
 		public bool canSpawn = false;
 
+		public bool spawnOnlyIfVisible = false;
+		public bool spawnOnlyIfInVisible = false;
+
 		//start spawning right away?
 		public bool spawnAtStart = true;
 
@@ -340,12 +343,24 @@ namespace SoManyDoors
 
 		void OnBecameVisible()
 		{
-			canSpawn = true;
+			if(spawnOnlyIfVisible) {
+				EnableSpawn();
+			}
+			else if(spawnOnlyIfInVisible) {
+				DisableSpawn();
+			}
+			
+			
 		}
 
 		void OnBecameInvisible()
 		{
-			canSpawn = false;
+			if(spawnOnlyIfVisible) {
+				DisableSpawn();
+			}
+			else if(spawnOnlyIfInVisible) {
+				EnableSpawn();
+			}
 		}
 
 		public void PutSpawnOnHold(bool hold)

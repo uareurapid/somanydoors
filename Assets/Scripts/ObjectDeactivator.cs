@@ -18,8 +18,12 @@ public class ObjectDeactivator : MonoBehaviour {
 	//the collider object tag we are listening for 
 	public string colliderObjectTag = "Player";
 	// Use this for initialization
+
+	public float delay = 0f;
 	void Start () {
-	
+		if(delay > 0f) {
+			PerformEnterActions();
+		}
 	}
 	
 	// Update is called once per frame

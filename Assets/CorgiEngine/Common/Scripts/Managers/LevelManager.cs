@@ -18,6 +18,9 @@ namespace MoreMountains.CorgiEngine
 	{
 		//TODO MODIFIED
 		List<ResetBehaviourScript> objectsToReset;
+		public UnityEngine.UI.Text levelNameText;
+
+		public bool showPlayerShadow = true;
 		
 		/// the possible checkpoint axis
 		public enum CheckpointsAxis { x, y, z}
@@ -98,7 +101,10 @@ namespace MoreMountains.CorgiEngine
 		protected override void Awake()
 		{
 			base.Awake();
-			InstantiatePlayableCharacters ();       
+			InstantiatePlayableCharacters ();      
+			if(levelNameText!=null) {
+				levelNameText.text = SceneManager.GetActiveScene().name;
+			} 
 	    }
 
 		/// <summary>
@@ -562,6 +568,14 @@ namespace MoreMountains.CorgiEngine
 				player.Freeze();	
 			}
 		}		
+
+		public virtual void HideCharacters()
+		{
+			foreach (Character player in Players)
+			{
+				player.GetComponent<Renderer>().enabled = false;	
+			}
+		}
 
 		/// <summary>
 		/// Unfreezes the character(s)

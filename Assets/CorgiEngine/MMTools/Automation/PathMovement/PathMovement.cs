@@ -23,6 +23,11 @@ namespace MoreMountains.Tools
 	/// </summary>
 	public class PathMovement : MonoBehaviour
 	{
+		//play a sound at specified indexes
+		public int[] playSoundAtIndexes;
+		public bool flipSprite = false; //also flips the sprite when the direction changes?
+
+		private int numStepsDone = 0;
 		/// the possible movement types
 		public enum PossibleAccelerationType
 		{
@@ -75,12 +80,14 @@ namespace MoreMountains.Tools
 		protected Vector3 _originalTransformPosition;
 		/// internal flag, hidden and shouldn't be accessed
 		protected bool _originalTransformPositionStatus = false;
+
+		private bool canMove = true;
 		/// if this is true, the object can move along the path
 		public virtual bool CanMove
 		{
 			get
 			{
-				return true;
+				return canMove;
 			}
 		}
 
@@ -95,19 +102,29 @@ namespace MoreMountains.Tools
 		protected float _distanceToNextPoint;
 		protected bool _endReached = false;
 
+		private bool originalState;
 		/// <summary>
 		/// Initialization
 		/// </summary>
 		protected virtual void Start()
 		{
 			//Initialization();
+			numStepsDone = 0;
 		}
 
+		void Awake() {
+			originalState = this.enabled;
+			//Debug.Log("ORIGINAL STATE: " + originalState +  "name: " + gameObject.name);
+		}
 		//TODO MODIFIED
 
 		public void OnEnable() {
-			Debug.Log("DEBUG: Initialization");
+			//Debug.Log("DEBUG: Initialization");
 			Initialization();
+		}
+
+		public bool GetOriginalEnabledState() {
+			return originalState;
 		}
 
 		/// <summary>
@@ -118,6 +135,7 @@ namespace MoreMountains.Tools
 			// on Start, we set our active flag to true
 			_active = true;
 			_endReached = false;
+			numStepsDone = 0;
 
 			// if the path is null we exit
 			if (PathElements == null || PathElements.Count < 1)
@@ -158,7 +176,7 @@ namespace MoreMountains.Tools
 			if (PathElements == null
 				|| PathElements.Count < 1
 				|| _endReached
-				|| !CanMove
+				|| !canMove
 				|| GameManager.Instance.Paused
 				)
 			{
@@ -166,6 +184,14 @@ namespace MoreMountains.Tools
 			}
 
 			Move();
+		}
+
+		public void DisableMovement() {
+			canMove = false;
+		}
+
+		public void EnableMovement() {
+			canMove = true;
 		}
 
 		/// <summary>
@@ -191,6 +217,35 @@ namespace MoreMountains.Tools
 			_distanceToNextPoint = (transform.position - (_originalTransformPosition + _currentPoint.Current)).magnitude;
 			if (_distanceToNextPoint < MinDistanceToGoal)
 			{
+
+				//TODO
+				//play sound at specific indexes
+				if(GetComponent<AudioSource>()!=null && playSoundAtIndexes!= null && playSoundAtIndexes.Length>0)
+				{
+	  				foreach(int idx in playSoundAtIndexes) {
+						if(_currentIndex == idx) {
+							GetComponent<AudioSource>().Play();
+						}
+					}
+					
+				}
+
+				numStepsDone += 1;
+				//simple back forth movement
+				if(flipSprite && PathElements.Count == 2 && numStepsDone > 1) {
+					//if(_currentIndex == PathElements.Count -1) {
+
+						if(PathElements[0].PathElementPosition.x == PathElements[1].PathElementPosition.x) {
+							//same x, vertical movement
+							GetComponent<SpriteRenderer>().flipY = !GetComponent<SpriteRenderer>().flipY;
+						}
+						else {
+							GetComponent<SpriteRenderer>().flipX = !GetComponent<SpriteRenderer>().flipX;
+						}
+						
+					//}
+				} 
+
 				//we check if we need to wait
 				if (PathElements.Count > _currentIndex)
 				{
@@ -216,14 +271,16 @@ namespace MoreMountains.Tools
 		/// </summary>
 		public virtual void MoveAlongThePath()
 		{
+
 			switch (AccelerationType)
 			{
+
 				case PossibleAccelerationType.ConstantSpeed:
 					transform.position = Vector3.MoveTowards(transform.position, _originalTransformPosition + _currentPoint.Current, Time.deltaTime * MovementSpeed);
 					break;
 
 				case PossibleAccelerationType.EaseOut:
-					transform.position = Vector3.Lerp(transform.position, _originalTransformPosition + _currentPoint.Current, Time.deltaTime * MovementSpeed);
+					transform.position = Vector3.Lerp(transform.position, _originalTransformPosition + _currentPoint.Current, Time.deltaTime * MovementSpeed);	
 					break;
 
 				case PossibleAccelerationType.AnimationCurve:

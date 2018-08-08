@@ -13,15 +13,19 @@ public class SwapSpriteScript : MonoBehaviour {
 	public float maxSwaps = 0; //0 means forever
 	private int numSwaps = 0;
 
+	public float repeatCycleAfterDelay = 0f; //only is max swaps is set
+
 	public bool isController = false; 
 	public float controllerSwitchDelay = 0.5f;//only applies if is controller
+
+	public int callControllerAfterTimes = 2; //when to invoke the controller script
 	
 	// Use this for initialization
 	void Start () {
 		lastUsedSprite = 0;
 		numSwaps = 0;
 		lastSwapTime=0;
-		if (swapDelay > 0f && canSwap) {
+		if (swapDelay > 0f && !canSwap) {
 			Invoke ("AllowSwap", swapDelay);
 		}
 	}
@@ -43,6 +47,16 @@ public class SwapSpriteScript : MonoBehaviour {
 
 				if(maxSwaps > 0 && numSwaps >= maxSwaps) {
 				  canSwap = false;
+
+				//if is controller, swicth it at the same time of the sprite swap
+				if (isController && callControllerAfterTimes == numSwaps) {
+			
+					Invoke("SwitchController",controllerSwitchDelay);
+				}
+				  //repeat
+				  if(repeatCycleAfterDelay > 0f) {
+						StartCoroutine(RestartSwapCycle());
+				  }
 				}
 			}
 		}
@@ -65,10 +79,6 @@ public class SwapSpriteScript : MonoBehaviour {
 		}
 		else {
 			renderer.sprite = sprites[lastUsedSprite];
-		}
-		//if is controller, swicth it at the same time of the sprite swap
-		if (isController) {
-			Invoke("SwitchController",controllerSwitchDelay);
 		}
 		
 	}
@@ -101,8 +111,14 @@ public class SwapSpriteScript : MonoBehaviour {
 	}
 
 	void SwitchController() {
-		//ControllerScript controller = gameObject.GetComponent<ControllerScript>();
-		//controller.Switch();
+		ControllerScript controller = gameObject.GetComponent<ControllerScript>();
+		controller.DoAction();
+	}
+
+	IEnumerator RestartSwapCycle() {
+		yield return new WaitForSeconds(repeatCycleAfterDelay);
+		numSwaps = 0;
+		canSwap = true;
 	}
 	
 	public bool CanSwap() {

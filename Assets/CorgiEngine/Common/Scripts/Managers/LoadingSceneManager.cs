@@ -66,7 +66,7 @@ namespace MoreMountains.CorgiEngine
 		protected virtual void Start() 
 		{
 			if(loadOnStart) {
-				_loadingTextValue=LoadingText.text;
+//TODO modified				_loadingTextValue=LoadingText.text;
 					if (_sceneToLoad != "")
 					{
 						StartCoroutine(LoadAsynchronously());
@@ -136,7 +136,7 @@ namespace MoreMountains.CorgiEngine
 			MMEventManager.TriggerEvent (new MMFadeOutEvent (StartFadeDuration));
 			//LoadingCompleteAnimation.alpha=0;
 			//LoadingProgressBar.GetComponent<Image>().fillAmount = 0f;
-			LoadingText.text = _loadingTextValue;
+//TODO modified			LoadingText.text = _loadingTextValue;
 		}
 
 		/// <summary>

@@ -17,8 +17,9 @@ public class Door : MonoBehaviour {
 
 	private Sprite originalSprite;
 	public Sprite openDoorSprite;
-
+	public GameObject portal;
 	public float showSignDuration = 1.3f; //for how long
+	public float showPortalDuration = 2.5f; //for how long
 	// Use this for initialization
 	void Start () {
 		originalSprite = GetComponent<SpriteRenderer>().sprite;
@@ -26,10 +27,10 @@ public class Door : MonoBehaviour {
 		UnityEngine.UI.Text num = GetComponentInChildren<UnityEngine.UI.Text>();
 		if(num!=null) {
 			if(isStartDoor) {
-				num.text = "start";
+				num.text = "";
 			}
 			else if(isFinalDoor) {
-				num.text = "exit";
+				num.text = "";
 			}
 			else {
 				num.text = string.Format("{0}",doorNumber);
@@ -62,6 +63,10 @@ public class Door : MonoBehaviour {
 					SoundEffectsHelper.Instance.PlayOpenBadDoorSound();
 				}
 				else {
+					if(portal!=null) {
+						portal.SetActive(true);
+						StartCoroutine(HidePortal());
+					}
 					SoundEffectsHelper.Instance.PlayOpenGoodDoorSound();
 				}
 				OpenDoor();	
@@ -69,6 +74,8 @@ public class Door : MonoBehaviour {
 
 			//BAD one??
 			if(badDoor) {
+
+				SpecialEffectsHelper.Instance.ShowWrongPathImage();
 
 				//BAD door
 				dangerSign.SetActive(true);
@@ -84,6 +91,11 @@ public class Door : MonoBehaviour {
 
 			
 		}
+	}
+
+	IEnumerator HidePortal() {
+		yield return new WaitForSeconds(showPortalDuration);
+		portal.SetActive(false);
 	}
 
 	void OpenDoor() {

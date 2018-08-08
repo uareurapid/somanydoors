@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using System.Collections;
 using MoreMountains.CorgiEngine;
+using MoreMountains.Tools;
 
 namespace SoManyDoors {
 
@@ -8,9 +9,15 @@ namespace SoManyDoors {
 	
 	    private Vector3 startPosition;
 		private Quaternion startRotation;
-	
+		public bool alsoOnBecameInvisible = false;//set back to start pos?
 		Vector2 velocity;
 		Rigidbody2D body;
+
+		private Transform parent;
+
+		private Vector2 localPositionOnParent;
+
+		private bool isVisible;
 		// Use this for initialization
 		void Start () {
 		 startPosition = transform.position;
@@ -19,6 +26,11 @@ namespace SoManyDoors {
 		 if(body!=null) {
 			velocity = body.velocity;	
 		 }
+
+		 if(transform.parent != null) {
+			parent = transform.parent;
+			localPositionOnParent = transform.localPosition;
+		 }
 	
 		 LevelManager.Instance.AddResetableBehaviourObject(this);
 		}
@@ -26,6 +38,17 @@ namespace SoManyDoors {
 		// Update is called once per frame
 		void Update () {
 		
+		}
+
+		void OnBecameVisible() {
+			isVisible = true;
+		}
+
+		void OnBecameInvisible() {
+			if(isVisible && alsoOnBecameInvisible) {
+				isVisible = false;
+				ResetOriginalBehaviour();
+			}
 		}
 	
 		public void ResetOriginalBehaviour() {
@@ -38,6 +61,24 @@ namespace SoManyDoors {
 		 if(body!=null) {
 			body.velocity = velocity;		
 		 }
+
+		 if(parent!=null) {
+			transform.parent = parent;
+			transform.localPosition = localPositionOnParent;
+		 }
+
+		 //enable movement again
+		 /*PathMovement movement = GetComponent<PathMovement>();
+		 if(movement!=null) {
+
+				
+				if(movement.enabled && movement.CanMove == false && movement.GetOriginalEnabledState()) {
+					movement.EnableMovement();
+				}
+				
+				//movement.OnEnable();
+				
+		 }	*/
 	
 		}
 	}

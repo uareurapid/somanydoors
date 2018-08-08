@@ -18,6 +18,9 @@ public class ShakeScript : MonoBehaviour {
 	
 		if(shakeDelay > 0f) {
 			Invoke("StartShaking", shakeDelay);
+			if(forHowLong > 0f) {
+				Invoke("StopShaking", forHowLong);
+			}
 		}
 	}
 	
@@ -31,11 +34,6 @@ public class ShakeScript : MonoBehaviour {
 		Vector3 position = new Vector3(transform.position.x,transform.position.y,transform.position.z);
 		Vector3 newPosition = Random.insideUnitCircle * shakeAmount;
 		transform.position = position + newPosition;
-//		Handheld.Vibrate();
-
-		if(forHowLong > 0f) {
-			Invoke("StopShaking", forHowLong);
-		}
 
 	  }
 		
@@ -48,8 +46,10 @@ public class ShakeScript : MonoBehaviour {
 	}
 
 	public void StartShaking() {
-
 	  shake = true;
+	  if(forHowLong > 0f) {
+		 Invoke("StopShaking", forHowLong);
+	  }
 	}
 
 	public void StopShaking() {

@@ -5,6 +5,8 @@ using SoManyDoors;
 public class ResetableGravityScale : MonoBehaviour,ResetBehaviourScript {
 
     float initialGravityScale;
+	public bool alsoOnBecameInvisible = false;//set back to start pos?
+	private bool isVisible;
 	// Use this for initialization
 	void Start () {
 	  initialGravityScale = GetComponent<Rigidbody2D>().gravityScale;
@@ -18,5 +20,16 @@ public class ResetableGravityScale : MonoBehaviour,ResetBehaviourScript {
 
 	public void ResetOriginalBehaviour() {
 		GetComponent<Rigidbody2D>().gravityScale = initialGravityScale;
+	}
+
+	void OnBecameVisible() {
+		isVisible = true;
+	}
+
+	void OnBecameInvisible() {
+		if(isVisible && alsoOnBecameInvisible) {
+			ResetOriginalBehaviour();
+		}
+		isVisible = false;
 	}
 }

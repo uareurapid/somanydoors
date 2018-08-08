@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
- 
+//fades a sprite or a UI image
 public class FadeSpriteAlpha : MonoBehaviour {
  
     public float fadeSpeed = 1f;
@@ -14,11 +14,16 @@ public class FadeSpriteAlpha : MonoBehaviour {
     public float maximum = 1f;
     public float duration = 5.0f;
     private float startTime;
+
+	private UnityEngine.UI.Image image;
      // Use this for initialization
      
      // Invisible on Awake
      void Start() {
 		 sprite = GetComponent<SpriteRenderer>();
+		 if(sprite==null) {
+			image = GetComponent<UnityEngine.UI.Image>();
+		 }
          //sprite.color = new Color(1f,1f,1f,1.0f);
 		 startTime = Time.time;
      }
@@ -27,7 +32,12 @@ public class FadeSpriteAlpha : MonoBehaviour {
      void Update () {
 		
 		float t = (Time.time - startTime) / duration;
-        sprite.color = new Color(1f,1f,1f,Mathf.SmoothStep(maximum,minimum, t));
+		if(sprite==null) {
+			image.color = new Color(1f,1f,1f,Mathf.SmoothStep(maximum,minimum, t));
+		}
+        else {
+			sprite.color = new Color(1f,1f,1f,Mathf.SmoothStep(maximum,minimum, t));
+		}
 
 		/*if(fadeVal > 0f) {
 			fadeVal -= 0.1f;

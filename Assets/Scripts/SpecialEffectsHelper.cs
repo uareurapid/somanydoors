@@ -1,4 +1,6 @@
 ﻿using UnityEngine;
+using System.Collections;
+using MoreMountains.Tools;
 
 /// <summary>
 /// Creating instance of particles from code with no effort
@@ -10,6 +12,7 @@ public class SpecialEffectsHelper : MonoBehaviour
 	/// </summary>
 	private static SpecialEffectsHelper instance;
 
+	public UnityEngine.UI.Image wrongPathImage;
 	public Texture2D lightNingTexture;
 
     public Transform lightningBolt;
@@ -330,6 +333,7 @@ public class SpecialEffectsHelper : MonoBehaviour
 		FadeInOut fade = Camera.main.GetComponent<FadeInOut>();
 		if (fade != null)
 		{
+			fade.enabled = true;//TODO check
 			fade.SetNewFadeTexture(lightNingTexture, speed);
 			fade.FadeIn();
 			Invoke("ResetFadeTexture", 2f);
@@ -354,6 +358,26 @@ public class SpecialEffectsHelper : MonoBehaviour
 		}
 			
 			
+	}
+
+	public void ShowWrongPathImage() {
+		if(wrongPathImage!=null) {
+			wrongPathImage.enabled = true;
+			AutoRotate rotate = wrongPathImage.GetComponent<AutoRotate>();
+			if(rotate!=null) {
+				rotate.enabled = true;
+			}
+			StartCoroutine(HideWrongPathImage(rotate));
+		}
+		
+	}
+
+	IEnumerator HideWrongPathImage(AutoRotate rotate) {
+		yield return new WaitForSeconds(1.0f);
+		wrongPathImage.enabled = false;
+		if(rotate!=null) {
+			rotate.enabled = false;
+		}
 	}
 	
 	//Note: Because we can have multiple particles in the scene at the same time, 

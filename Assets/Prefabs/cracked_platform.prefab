@@ -70,7 +70,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1041510489658424}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -5.67, y: -5.44, z: -0.11744053}
+  m_LocalPosition: {x: 0.57750785, y: 10.16592, z: -0.11744053}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 4978776606485768}
@@ -98,7 +98,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1196412970039380}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.37, z: 0.11744053}
+  m_LocalPosition: {x: 0, y: 0.305, z: 0.11744053}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 4330201141746778}
@@ -152,7 +152,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 0.8, y: 0.2}
+  m_Size: {x: 0.9, y: 0.1}
   m_EdgeRadius: 0
 --- !u!95 &95212627065623880
 Animator:
@@ -210,6 +210,7 @@ MonoBehaviour:
   enableImmediatellyAfterDelay: 0
   delay: 1
   onlyEnableAnimation: 1
+  onlyMakeShake: 0
   colliderObjectTag: Player
 --- !u!114 &114871969184005516
 MonoBehaviour:

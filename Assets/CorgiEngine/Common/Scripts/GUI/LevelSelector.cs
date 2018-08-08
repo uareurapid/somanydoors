@@ -18,6 +18,7 @@ namespace MoreMountains.CorgiEngine
 		/// </summary>
 	    public virtual void GoToLevel()
 	    {
+			SoundEffectsHelper.Instance.PlayUiSettingsSound();
 	        LevelManager.Instance.GotoLevel(LevelName);
 	    }
 
@@ -26,6 +27,7 @@ namespace MoreMountains.CorgiEngine
 		/// </summary>
 	    public virtual void RestartLevel()
 		{
+			SoundEffectsHelper.Instance.PlayUiSettingsSound();
 			// we trigger an unPause event for the GameManager (and potentially other classes)
 			MMEventManager.TriggerEvent (new CorgiEngineEvent (CorgiEngineEventTypes.UnPause));
 			LoadingSceneManager.LoadScene(LevelName !=null ? LevelName : SceneManager.GetActiveScene().name);
