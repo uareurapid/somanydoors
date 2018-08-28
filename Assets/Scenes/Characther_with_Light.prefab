@@ -286,7 +286,7 @@ MonoBehaviour:
   CrawlAuthorized: 1
   CrawlSpeed: 4
   ResizeColliderWhenCrouched: 1
-  CrouchedBoxColliderSize: {x: 1, y: 1}
+  CrouchedBoxColliderSize: {x: 0.5, y: 0.5}
   InATunnel: 0
 --- !u!114 &114084857954464710
 MonoBehaviour:

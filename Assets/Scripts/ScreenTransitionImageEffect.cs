@@ -100,7 +100,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
     }
 
 
-	public void CloseIn() {
+	public void CloseIn(bool playerStillAlive = true) {
 
 		startClosed = false;
 		isDone = false;
@@ -109,6 +109,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 		maskValue = 0.0f;
 		UICameraElements.SetActive(false);
 		SecondaryUIElements.SetActive(false);
+		//TODO if player still alivel close in on Game Over Message, then open out on the menu
 		//StartCoroutine(ResetGameElements());
 
 		
@@ -154,7 +155,6 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 					isDone = true;
 					ResetGameElements(); //reset while i´m not seeing them re-positioning on screen
 					maskValue = 1f;
-					Debug.Log("DO IT NOW####################");
 					SecondaryUIElements.GetComponentInChildren<UnityEngine.UI.Text>().text = "Get Ready!";
 					SecondaryUIElements.SetActive(true);
 					if(LevelManager.Instance.isPlayerStillAlive()) {

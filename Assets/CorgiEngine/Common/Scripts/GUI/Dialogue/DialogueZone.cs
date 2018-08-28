@@ -28,6 +28,8 @@ namespace MoreMountains.CorgiEngine
 		/// the text alignment in the box used to display the text
 		public TextAnchor Alignment = TextAnchor.MiddleCenter;
 
+		public float lifetime = 5.0f;
+
 
 		[Space(10)]
 		

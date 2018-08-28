@@ -28,6 +28,8 @@ TagManager:
   - Elevator
   - LevelCleared
   - Impactable
+  - NiceText
+  - StartDoor
   layers:
   - Default
   - TransparentFX

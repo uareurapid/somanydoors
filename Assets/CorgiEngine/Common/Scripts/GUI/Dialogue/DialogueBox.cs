@@ -10,6 +10,12 @@ namespace MoreMountains.CorgiEngine
 	/// </summary>
 	public class DialogueBox : MonoBehaviour 
 	{
+
+		public bool freezePlayer = true;
+
+		public bool activableMoreThanOnce = false;
+
+		public float freezeInterval = 3f;
 		/// the text panel background
 		public Image TextPanel;
 		/// the arrow pointing down on the dialogue box
@@ -17,11 +23,21 @@ namespace MoreMountains.CorgiEngine
 		/// the text to display
 		public Text DialogueText;
 		/// the Button A prompt
-		public GameObject ButtonA;
+		//public GameObject ButtonA;
+
+		private bool activated = false;
 
 	    protected Color _backgroundColor;
 	    protected Color _textColor;
 	    protected SpriteRenderer _buttonSpriteRenderer;
+
+		public string colliderTag = "Player";
+
+		public bool autoFade = true;
+		public string[] text;
+		public float speechInterval = 1.5f;
+
+		private int currentSpeechIndex = 0;
 		
 		/// <summary>
 		/// Changes the text.
@@ -38,7 +54,89 @@ namespace MoreMountains.CorgiEngine
 		/// <param name="state">If set to <c>true</c> state.</param>
 		public virtual void ButtonActive(bool state)
 		{
-			ButtonA.SetActive(state);
+			//ButtonA.SetActive(state);
+		}
+
+		public void OnTriggerEnter2D(Collider2D collider) {
+
+			if(activated && !activableMoreThanOnce) {
+				return;
+			}
+			Debug.Log("COLLIDED WITH " + collider.tag);
+			if(collider.CompareTag(colliderTag)) {
+
+				activated = true;
+
+				ChangeText(text[currentSpeechIndex]);
+				ChangeColor(Color.white, Color.black);
+
+				if(text.Length > 1 && currentSpeechIndex < text.Length-1) {
+
+					InvokeRepeating("ChangeSpeech", speechInterval, speechInterval);
+					
+				}
+
+				FadeIn(2f);
+
+				if(freezePlayer) {
+					StartCoroutine(FreezePlayer());
+					StartCoroutine(UnfreezePlayer());
+				}
+				
+				
+				
+
+				
+			}
+
+		}
+
+		public void OnTriggerExit2D(Collider2D collider) {
+			if(collider.CompareTag(colliderTag)) {
+
+				activated = true;
+				//ChangeText("");
+				if(freezePlayer) {
+					LevelManager.Instance.UnFreezeCharacters();
+				}
+
+				if(text.Length==1 || currentSpeechIndex == text.Length-1) {
+					currentSpeechIndex = 0;
+					FadeOut(2f);
+				}//else only fade when text is over
+				
+			}
+		}
+
+		IEnumerator FreezePlayer() {
+			//so i have time to get to the ground for instance
+			yield return new WaitForSeconds(1f);
+			LevelManager.Instance.FreezeCharacters();
+		}
+
+		void ChangeSpeech() {
+
+			currentSpeechIndex += 1;
+			ChangeText(text[currentSpeechIndex]);
+			if(currentSpeechIndex == text.Length-1) {
+				CancelInvoke("ChangeSpeech");
+				StartCoroutine(StartFadeOut());
+			}
+		}
+
+		IEnumerator StartFadeOut()  {
+			yield return new WaitForSeconds(speechInterval);
+			currentSpeechIndex = 0;
+			FadeOut(2f);
+		}
+
+		IEnumerator UnfreezePlayer() {
+
+			yield return new WaitForSeconds(freezeInterval);
+			LevelManager.Instance.UnFreezeCharacters();
+			if(autoFade && currentSpeechIndex == text.Length-1) {
+				FadeOut(2f);
+			}
 		}
 		
 		/// <summary>
@@ -55,11 +153,11 @@ namespace MoreMountains.CorgiEngine
 			Color newTextColor=new Color(_textColor.r,_textColor.g,_textColor.b,0);
 			
 			TextPanel.color=newBackgroundColor;
-			TextPanelArrowDown.color=newBackgroundColor;
+			//TextPanelArrowDown.color=newBackgroundColor;
 			DialogueText.color=newTextColor;
 			
-			_buttonSpriteRenderer=ButtonA.GetComponent<SpriteRenderer>();
-			_buttonSpriteRenderer.material.color=new Color(1f,1f,1f,0f);
+			//_buttonSpriteRenderer=ButtonA.GetComponent<SpriteRenderer>();
+			//_buttonSpriteRenderer.material.color=new Color(1f,1f,1f,0f);
 		}
 		
 		/// <summary>

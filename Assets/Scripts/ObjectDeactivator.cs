@@ -19,9 +19,11 @@ public class ObjectDeactivator : MonoBehaviour {
 	public string colliderObjectTag = "Player";
 	// Use this for initialization
 
+	public bool onlyOnCollision = false;
+
 	public float delay = 0f;
 	void Start () {
-		if(delay > 0f) {
+		if(delay > 0f && !onlyOnCollision) {
 			PerformEnterActions();
 		}
 	}
@@ -89,14 +91,31 @@ public class ObjectDeactivator : MonoBehaviour {
 
 	void OnTriggerEnter2D(Collider2D other) {
         if(other.gameObject.CompareTag(colliderObjectTag)) {
-			PerformEnterActions();
+
+			if(delay > 0f){
+				StartCoroutine(StartActionAfterDelay());
+			}
+			else {
+				PerformEnterActions();
+			}
+			
         }
 
     }
 
 	void OnCollisionEnter2D(Collision2D other) {
         if(other.gameObject.CompareTag(colliderObjectTag)) {
-			PerformEnterActions();
+			if(delay > 0f){
+				StartCoroutine(StartActionAfterDelay());
+			}
+			else {
+				PerformEnterActions();
+			}
         }
     }
+
+	IEnumerator StartActionAfterDelay() {
+		yield return new WaitForSeconds(delay);
+		PerformEnterActions();
+	}
 }

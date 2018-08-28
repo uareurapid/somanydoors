@@ -378,6 +378,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!1 &529552823
 GameObject:
   m_ObjectHideFlags: 0
@@ -585,8 +586,8 @@ RectTransform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 576844008}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 49.868958, y: -0.32595825, z: 190}
-  m_LocalScale: {x: 0.026333336, y: 0.026333336, z: 0.026333336}
+  m_LocalPosition: {x: 49.868927, y: -0.32595825, z: 190}
+  m_LocalScale: {x: 0.025, y: 0.025, z: 0.025}
   m_Children:
   - {fileID: 1689618182}
   - {fileID: 547395266}
@@ -804,6 +805,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &1088690360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -817,6 +819,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 2
   LoopInitialMovementDirection: 0
   PathElements:
@@ -999,7 +1003,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 7.9
+  orthographic size: 7.5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1069,6 +1073,7 @@ MonoBehaviour:
   Joystick: {fileID: 0}
   PointsText: {fileID: 0}
   LevelText: {fileID: 0}
+  numWrongPathsText: {fileID: 0}
   pauseText: {fileID: 0}
   current: {fileID: 0}
 --- !u!92 &1295474479
@@ -1108,7 +1113,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 10
+  orthographic size: 7.5
   m_Depth: 1
   m_CullingMask:
     serializedVersion: 2
@@ -1184,6 +1189,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7fc9c2285d13b4c5c9d8401ca50dfdb4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  wrongPathImage: {fileID: 0}
+  skullImage: {fileID: 0}
   lightNingTexture: {fileID: 0}
   lightningBolt: {fileID: 0}
   explodeTransform: {fileID: 0}

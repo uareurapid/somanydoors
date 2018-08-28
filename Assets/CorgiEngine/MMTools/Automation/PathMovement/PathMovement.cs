@@ -26,6 +26,9 @@ namespace MoreMountains.Tools
 		//play a sound at specified indexes
 		public int[] playSoundAtIndexes;
 		public bool flipSprite = false; //also flips the sprite when the direction changes?
+		
+		public bool flipSpriteX = false; //also flips the sprite at the end of the path?
+		public bool flipSpriteY = false; //also flips the sprite at the end of the path?
 
 		private int numStepsDone = 0;
 		/// the possible movement types
@@ -245,6 +248,18 @@ namespace MoreMountains.Tools
 						
 					//}
 				} 
+				else if(flipSpriteX || flipSpriteY) {
+
+					if(numStepsDone % (PathElements.Count-1) == 0) {
+
+						if(flipSpriteX) {
+							GetComponent<SpriteRenderer>().flipX = !GetComponent<SpriteRenderer>().flipX;
+						}
+						else {
+							GetComponent<SpriteRenderer>().flipY = !GetComponent<SpriteRenderer>().flipY;
+						}
+					}
+				}
 
 				//we check if we need to wait
 				if (PathElements.Count > _currentIndex)

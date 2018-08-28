@@ -25,8 +25,9 @@ namespace MoreMountains.CorgiEngine
 
 	       if (LevelNamePanel!=null && LevelNameText!=null)
 			{
-				LevelNamePanel.enabled=false;
-				LevelNameText.enabled=false;
+				LevelNameText.text = "Level Selection";
+				LevelNamePanel.enabled=true;
+				LevelNameText.enabled=true;
 	       }
 	    }
 
@@ -47,7 +48,9 @@ namespace MoreMountains.CorgiEngine
 		public virtual void TurnOffLevelName()
 		{
 			LevelNamePanel.enabled=false;
+			LevelNameText.text = "Level Selection";
 			LevelNameText.enabled=false;
+			
 		}
 	}
 

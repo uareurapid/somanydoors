@@ -1701,6 +1701,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -1807,6 +1809,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -4437,11 +4441,11 @@ Prefab:
     m_Modifications:
     - target: {fileID: 4961509707421220, guid: d2e7aea34309e40009f9bfdeef9c9efa, type: 2}
       propertyPath: m_LocalPosition.x
-      value: -6
+      value: 3.05
       objectReference: {fileID: 0}
     - target: {fileID: 4961509707421220, guid: d2e7aea34309e40009f9bfdeef9c9efa, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 0.431
+      value: 3.21
       objectReference: {fileID: 0}
     - target: {fileID: 4961509707421220, guid: d2e7aea34309e40009f9bfdeef9c9efa, type: 2}
       propertyPath: m_LocalPosition.z
@@ -4466,6 +4470,11 @@ Prefab:
     - target: {fileID: 4961509707421220, guid: d2e7aea34309e40009f9bfdeef9c9efa, type: 2}
       propertyPath: m_RootOrder
       value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 114804842375144116, guid: d2e7aea34309e40009f9bfdeef9c9efa,
+        type: 2}
+      propertyPath: PathElements.Array.data[1].PathElementPosition.x
+      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: d2e7aea34309e40009f9bfdeef9c9efa, type: 2}
@@ -6390,6 +6399,16 @@ Prefab:
       propertyPath: m_BackGroundColor.b
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 20875888248013522, guid: 5fc4825c30e6a46268880ce29e2f5b03,
+        type: 2}
+      propertyPath: orthographic size
+      value: 7.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114561018006445444, guid: 5fc4825c30e6a46268880ce29e2f5b03,
+        type: 2}
+      propertyPath: speedFactor
+      value: 1.5
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 114638851099208840, guid: 5fc4825c30e6a46268880ce29e2f5b03, type: 2}
   m_ParentPrefab: {fileID: 100100000, guid: 5fc4825c30e6a46268880ce29e2f5b03, type: 2}
@@ -6427,7 +6446,6 @@ Transform:
   m_Children:
   - {fileID: 201915481}
   - {fileID: 1218933297}
-  - {fileID: 982905250}
   m_Father: {fileID: 0}
   m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -6471,7 +6489,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 10
+  orthographic size: 7.5
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -6511,6 +6529,7 @@ MonoBehaviour:
   Joystick: {fileID: 832833005}
   PointsText: {fileID: 0}
   LevelText: {fileID: 0}
+  numWrongPathsText: {fileID: 721882022}
   pauseText: {fileID: 1966123516}
   current: {fileID: 0}
 --- !u!124 &587133923
@@ -7373,6 +7392,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 2
   LoopInitialMovementDirection: 0
   PathElements:
@@ -7517,6 +7538,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   wrongPathImage: {fileID: 982905251}
+  skullImage: {fileID: 721882021}
   lightNingTexture: {fileID: 0}
   lightningBolt: {fileID: 0}
   explodeTransform: {fileID: 0}
@@ -7568,6 +7590,7 @@ MonoBehaviour:
   numLifesText: {fileID: 1971616563}
   numDeathsText: {fileID: 1971616562}
   SecondaryUICamera: {fileID: 224715740}
+  maxWrongPaths: 10
   numLifes: 3
 --- !u!114 &661806782
 MonoBehaviour:
@@ -7600,7 +7623,7 @@ MonoBehaviour:
   openGoodDoorSound: {fileID: 8300000, guid: af60aaf0fc5e14e38957fd6421477895, type: 3}
   openBadDoorSound: {fileID: 8300000, guid: 1fbb9e908db924ba2955267c4f4a13e9, type: 3}
   gameOverPanelSound: {fileID: 0}
-  uiSettingsSound: {fileID: 0}
+  uiSettingsSound: {fileID: 8300000, guid: 5cb84cd412ed84b269a49f0796836f82, type: 3}
   largeExplosionSound: {fileID: 0}
   bounceSound: {fileID: 0}
   riseSound: {fileID: 8300000, guid: 78870e4e0dafb4606bf3dbaaaa6255ac, type: 3}
@@ -8465,6 +8488,138 @@ CanvasRenderer:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 713682895}
+--- !u!1001 &721882019
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1218933297}
+    m_Modifications:
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalPosition.x
+      value: -0.00009536743
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_RootOrder
+      value: 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.00009536743
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_SizeDelta.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+        type: 2}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 100100000, guid: 23f02d394f37e4f7996569d0ed12b0d2, type: 2}
+  m_IsPrefabParent: 0
+--- !u!224 &721882020 stripped
+RectTransform:
+  m_PrefabParentObject: {fileID: 224181946957404680, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+    type: 2}
+  m_PrefabInternal: {fileID: 721882019}
+--- !u!114 &721882021 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114307521946174524, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+    type: 2}
+  m_PrefabInternal: {fileID: 721882019}
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+--- !u!114 &721882022 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114117504902540840, guid: 23f02d394f37e4f7996569d0ed12b0d2,
+    type: 2}
+  m_PrefabInternal: {fileID: 721882019}
+  m_Script: {fileID: 708705254, guid: f70555f144d8491a825f0804e09c671c, type: 3}
 --- !u!1 &746020485
 GameObject:
   m_ObjectHideFlags: 0
@@ -9467,6 +9622,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -11259,7 +11416,7 @@ Prefab:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    m_TransformParent: {fileID: 587133919}
+    m_TransformParent: {fileID: 1218933297}
     m_Modifications:
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
@@ -11274,7 +11431,7 @@ Prefab:
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
       propertyPath: m_LocalPosition.z
-      value: 100
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
@@ -11299,7 +11456,7 @@ Prefab:
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
       propertyPath: m_RootOrder
-      value: 2
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
@@ -11354,17 +11511,17 @@ Prefab:
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
       propertyPath: m_LocalScale.x
-      value: 0.04167
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
       propertyPath: m_LocalScale.y
-      value: 0.04167
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 224259660709358802, guid: 527ca973a7a2f4f70980c9bcf69c5de8,
         type: 2}
       propertyPath: m_LocalScale.z
-      value: 0.04167
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 527ca973a7a2f4f70980c9bcf69c5de8, type: 2}
@@ -11756,6 +11913,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -13566,7 +13725,7 @@ RectTransform:
   m_GameObject: {fileID: 1218933296}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 100}
-  m_LocalScale: {x: 0.041666668, y: 0.041666668, z: 0.041666668}
+  m_LocalScale: {x: 0.03125, y: 0.03125, z: 0.03125}
   m_Children:
   - {fileID: 764856408}
   - {fileID: 878503519}
@@ -13584,6 +13743,8 @@ RectTransform:
   - {fileID: 198187540}
   - {fileID: 2111086256}
   - {fileID: 1971616560}
+  - {fileID: 982905250}
+  - {fileID: 721882020}
   m_Father: {fileID: 587133919}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -13675,6 +13836,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -14328,7 +14491,7 @@ Prefab:
     - target: {fileID: 21200006, guid: ed5592612cca943c4ab5a2773166e924, type: 2}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: b97c6200e72fd47a08e59c57be62d065,
+      objectReference: {fileID: 21300000, guid: 461de881d0fac4fd3ae9ef85d7bc2aa5,
         type: 3}
     - target: {fileID: 400006, guid: ed5592612cca943c4ab5a2773166e924, type: 2}
       propertyPath: m_LocalPosition.x
@@ -15247,6 +15410,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -15353,7 +15518,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.91764706, b: 0.4627451, a: 1}
+    m_HighlightedColor: {r: 0.84313726, g: 0.9098039, b: 0.5803922, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -15398,6 +15563,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Dungeon
+  locked: 0
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
 --- !u!114 &1357355393
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15638,6 +15806,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -20390,7 +20560,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Credits
+  m_Text: Level Selection
 --- !u!222 &1855941524
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -20613,6 +20783,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -22067,7 +22239,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.91764706, b: 0.4627451, a: 1}
+    m_HighlightedColor: {r: 0.84313726, g: 0.9098039, b: 0.5803922, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -22112,6 +22284,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: LevelSelection
+  locked: 0
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
 --- !u!114 &2095414878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22253,7 +22428,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 0.91855985, b: 0.46323532, a: 1}
+    m_HighlightedColor: {r: 0.84313726, g: 0.9098039, b: 0.5803922, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -22555,7 +22730,7 @@ Prefab:
     - target: {fileID: 224224498467199698, guid: 0f1199a61843c4be6abd6bc2946a4c8d,
         type: 2}
       propertyPath: m_RootOrder
-      value: 15
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 224224498467199698, guid: 0f1199a61843c4be6abd6bc2946a4c8d,
         type: 2}

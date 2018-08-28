@@ -11,16 +11,17 @@ public class HealthManager : MonoBehaviour {
 	public UnityEngine.UI.Text numDeathsText;
 	public GameObject SecondaryUICamera;
 
+	public int maxWrongPaths = 10;
 	private const int MAX_NUM_LIFES = 3;
 	public int numLifes = 3;
 
-	//private int numDeaths = 0;
-
+	private int numWrongPaths = 0;
 	private bool isDying = false;
 	//avoid kill when being killed already
 	// Use this for initialization
 	void Start () {
 		numLifes = MAX_NUM_LIFES;
+		numWrongPaths = 0;
 		//ReviveAllLifes();
 		UpdateNumLifes();
 		UpdateNumDeaths();
@@ -61,6 +62,7 @@ public class HealthManager : MonoBehaviour {
 		
 		if(numLifes > 0 ) {
 			numLifes = numLifes - 1;
+			ResetWrongPaths();
 			isDying = true;
 		}
 		else {
@@ -70,6 +72,11 @@ public class HealthManager : MonoBehaviour {
 
 		UpdateNumLifes();
 		numDeathsText.text = string.Format("x {0}", numDeaths);
+	}
+
+	private void ResetWrongPaths() {
+		numWrongPaths = maxWrongPaths; 
+		//RESET THIS ONE
 	}
 
 	public bool HasMoreLifes() {
@@ -88,7 +95,20 @@ public class HealthManager : MonoBehaviour {
 		
 	}
 
+	public void incrementWrongPathCounter(){
+		numWrongPaths += 1;
+		if(numWrongPaths == maxWrongPaths) {
+			TakeOAllLifes();
+			isDying = true;
+		}
+	}
+
+	public int getRemainingNumWrongPaths() {
+		return Mathf.Max(maxWrongPaths - numWrongPaths,0);
+	}
+
 	public void ReviveAllLifes() {
+		numWrongPaths = 0;
 		numLifes = MAX_NUM_LIFES;
 		UpdateNumLifes();
 		SecondaryUICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Get Ready!";
@@ -120,7 +140,8 @@ public class HealthManager : MonoBehaviour {
 	}
 
 	public void ShowGameOver(){
-		//UICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Game Over!";
+//TODO this line was commented
+		//SecondaryUICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Game Over!";
 		StartCoroutine(OpenOutAndShowMenu(2.0f));
 	}
 
@@ -129,6 +150,9 @@ public class HealthManager : MonoBehaviour {
 		Camera.main.GetComponent<ScreenTransitionImageEffect>().OpenOut();
 		//TODO call the other menu stuff
 		GUIManager.Instance.setGameOverText();
-		GUIManager.Instance.SetPause(true);	
+		//Show Pause Menu
+		GUIManager.Instance.SetPause(true);
+		//set timescale to 0
+		GameManager.Instance.Pause();	
 	}
 }

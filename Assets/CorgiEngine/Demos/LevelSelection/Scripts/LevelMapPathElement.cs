@@ -61,7 +61,7 @@ namespace MoreMountains.CorgiEngine
 		protected virtual void Start () 
 		{
 			// we turn our path element invisible (we want it on for positioning on scene view but not in our game
-			GetComponent<SpriteRenderer>().enabled=false;
+			//GetComponent<SpriteRenderer>().enabled=false;
 		}
 
 		/// <summary>

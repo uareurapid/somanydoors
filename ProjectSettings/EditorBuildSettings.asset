@@ -41,8 +41,8 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/CorgiEngine/Demos/Corgi3D/Corgi3D.unity
     guid: 21235c11eb96a4cce9524e313642ab64
-  - enabled: 0
-    path: Assets/CorgiEngine/Demos/LevelSelection/LevelSelection.unity
+  - enabled: 1
+    path: Assets/Scenes/LevelSelection.unity
     guid: 0bba9bfc439ed1f458ec61e4c0008ebd
   - enabled: 0
     path: Assets/CorgiEngine/Demos/Minimal/MinimalLevel.unity
@@ -101,3 +101,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/The Building.unity
     guid: 388b067539e084592a1f2b12b882cf9e
+  - enabled: 1
+    path: Assets/Scenes/The Lessons.unity
+    guid: 3c79b13d9fc5a4e44bb0e27a89f48dc9
+  - enabled: 1
+    path: Assets/Scenes/The Lessons 2.unity
+    guid: 8fb9db504e9a547bcba2a9c26b6af941
+  - enabled: 1
+    path: Assets/Scenes/The Night.unity
+    guid: 65a239ed6216f4ac7a06d2f6fe513152

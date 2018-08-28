@@ -280,6 +280,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -808,6 +810,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &473113321
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -899,6 +902,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &502303936
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -912,6 +916,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements: []
@@ -1334,6 +1340,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 1
   PathElements:
@@ -1854,6 +1862,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -1895,6 +1905,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Ruins
+  locked: 0
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
 --- !u!114 &1081448136
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2159,6 +2172,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -2255,6 +2270,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &1266171678
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2348,7 +2364,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 7
+  orthographic size: 7.5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -2526,6 +2542,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &1343041642
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2722,6 +2739,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -2762,7 +2781,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d042072253d11428147ba0d074fa39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LevelName: The Flood
+  LevelName: The Lessons
+  locked: 0
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
 --- !u!114 &1388193049
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2860,7 +2882,7 @@ RectTransform:
   m_GameObject: {fileID: 721683721}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 100}
-  m_LocalScale: {x: 0.054166667, y: 0.054166667, z: 0.054166667}
+  m_LocalScale: {x: 0.03125, y: 0.03125, z: 0.03125}
   m_Children:
   - {fileID: 448518840}
   - {fileID: 1745617611}
@@ -3028,6 +3050,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &1573797545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3110,6 +3133,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -3471,6 +3496,7 @@ MonoBehaviour:
   Joystick: {fileID: 0}
   PointsText: {fileID: 0}
   LevelText: {fileID: 0}
+  numWrongPathsText: {fileID: 0}
   pauseText: {fileID: 0}
   current: {fileID: 0}
 --- !u!92 &1896010358
@@ -3510,7 +3536,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 13
+  orthographic size: 7.5
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -3597,6 +3623,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &2055608433
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3684,6 +3711,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playSoundAtIndexes: 
   flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
   CycleOption: 0
   LoopInitialMovementDirection: 0
   PathElements:
@@ -3725,6 +3754,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Flood
+  locked: 0
+  lockedImage: {fileID: 0}
+  unlockedImage: {fileID: 0}
 --- !u!114 &2138663080
 MonoBehaviour:
   m_ObjectHideFlags: 0

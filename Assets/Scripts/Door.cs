@@ -20,8 +20,10 @@ public class Door : MonoBehaviour {
 	public GameObject portal;
 	public float showSignDuration = 1.3f; //for how long
 	public float showPortalDuration = 2.5f; //for how long
+	public bool isLastBeforeFinal = false;//last door before reaching the final one?
 	// Use this for initialization
 	void Start () {
+		
 		originalSprite = GetComponent<SpriteRenderer>().sprite;
 		//always get the correct door number from the door itself
 		UnityEngine.UI.Text num = GetComponentInChildren<UnityEngine.UI.Text>();
@@ -73,24 +75,51 @@ public class Door : MonoBehaviour {
 			}
 
 			//BAD one??
-			if(badDoor) {
-
-				SpecialEffectsHelper.Instance.ShowWrongPathImage();
+			if (badDoor)
+			{
 
 				//BAD door
 				dangerSign.SetActive(true);
 				lightningSign.SetActive(true);
-
 				Camera.main.GetComponent<ShakeScript>().StartShaking(0.5f);
-				StartCoroutine(HideSkull());
+
+				HealthManager.Instance.incrementWrongPathCounter();
+				int numRemainingTries = HealthManager.Instance.getRemainingNumWrongPaths();
+				if(numRemainingTries == 0) {
+
+					Character character = col.GetComponent<Character>();
+					if (character != null)
+					{
+						LevelManager.Instance.KillPlayer(character);
+					}
+				}
+				else {
+					SpecialEffectsHelper.Instance.ShowWrongPathImage(numRemainingTries);
+					StartCoroutine(HideSkull());
+				}
+				
+				
+				
+				
 			}
 
-			
+			if(isLastBeforeFinal) {
 
-			
-
+				GameObject obj= GameObject.FindGameObjectWithTag("NiceText");
+				if(gameObject!=null) {
+					UnityEngine.UI.Image image = obj.GetComponent<UnityEngine.UI.Image>();
+					image.enabled = true;
+					StartCoroutine(HideNiceText(image));
+				}
+				
+			}
 			
 		}
+	}
+
+	IEnumerator HideNiceText(UnityEngine.UI.Image image) {
+		yield return new WaitForSeconds(2f);
+		image.enabled = false;
 	}
 
 	IEnumerator HidePortal() {

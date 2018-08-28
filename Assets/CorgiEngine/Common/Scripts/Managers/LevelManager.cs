@@ -468,8 +468,11 @@ namespace MoreMountains.CorgiEngine
 
 				DisablePlayerChildren(player);
 				
-				StartCoroutine(PlayRiseSound(player.transform.position));
 				HealthManager.Instance.TakeOneLife();
+
+				bool isPlayerAlive = isPlayerStillAlive();
+				StartCoroutine(PlayRiseSound(player.transform.position,isPlayerAlive));
+
 				MMEventManager.TriggerEvent(new CorgiEngineEvent(CorgiEngineEventTypes.PlayerDeath));
 
 				//bool stillAlive = isPlayerStillAlive();
@@ -479,19 +482,20 @@ namespace MoreMountains.CorgiEngine
 					
 				//	StartCoroutine (SoloModeRestart ());
 				//}
-				if(!isPlayerStillAlive()) {
+				if(!isPlayerAlive) {
 					//TODO
 					HealthManager.Instance.ShowGameOver();
 				}
 			}
 		}
 
-		IEnumerator PlayRiseSound(Vector3 pos) {
+		//rise skull, close in, and show get read message
+		IEnumerator PlayRiseSound(Vector3 pos, bool isPlayerAlive) {
 			yield return new WaitForSeconds(1.0f);
 			SpecialEffectsHelper.Instance.PlayRiseEffect(pos);
 			SoundEffectsHelper.Instance.PlayJRiseSound();
 			//TODO MODIFIED
-			Camera.main.GetComponent<ScreenTransitionImageEffect>().CloseIn();
+			Camera.main.GetComponent<ScreenTransitionImageEffect>().CloseIn(isPlayerAlive);
 		}
 
 		public void RespawnPlayer() {

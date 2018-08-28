@@ -12,15 +12,35 @@ namespace MoreMountains.CorgiEngine
 	{
 		/// the exact name of the target level
 	    public string LevelName;
-
+		public bool locked = false;
+		public Sprite lockedImage;
+		public Sprite unlockedImage;
+		private SpriteRenderer levelStatusImage;
 		/// <summary>
 		/// Loads the level specified in the inspector
 		/// </summary>
 	    public virtual void GoToLevel()
 	    {
-			SoundEffectsHelper.Instance.PlayUiSettingsSound();
-	        LevelManager.Instance.GotoLevel(LevelName);
+			if(!locked) {
+				SoundEffectsHelper.Instance.PlayUiSettingsSound();
+	        	LevelManager.Instance.GotoLevel(LevelName);
+			}
+			
 	    }
+
+		void Start() {
+
+			levelStatusImage = gameObject.transform.GetChild(0).GetComponent<SpriteRenderer>();
+			if(levelStatusImage!=null) {
+					if(locked) {
+						levelStatusImage.sprite = lockedImage;
+					}
+					else {
+						levelStatusImage.sprite = unlockedImage;
+					}
+			}
+			
+		}
 
 		/// <summary>
 		/// Restarts the current level

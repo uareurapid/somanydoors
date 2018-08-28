@@ -1,0 +1,20 @@
+﻿<Properties StartupConfiguration="{C6725D26-BEEF-7C39-EB52-335CCC31AA5C}|Unit Tests">
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/Door.cs">
+    <Files>
+      <File FileName="Assets/Scripts/Door.cs" Line="23" Column="82" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/GUI/Dialogue/DialogueBox.cs" Line="1" Column="1" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/LevelManager.cs" Line="454" Column="23" />
+      <File FileName="Assets/Scripts/ScreenTransitionImageEffect.cs" Line="161" Column="36" />
+      <File FileName="Assets/Scripts/SpecialEffectsHelper.cs" Line="365" Column="14" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/GUI/GUIManager.cs" Line="71" Column="43" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/Agents/Damage/KillPlayerOnTouch.cs" Line="34" Column="30" />
+      <File FileName="Assets/Scripts/HealthManager.cs" Line="57" Column="14" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

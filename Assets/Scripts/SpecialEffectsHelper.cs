@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using System.Collections;
 using MoreMountains.Tools;
+using MoreMountains.CorgiEngine;
 
 /// <summary>
 /// Creating instance of particles from code with no effort
@@ -13,6 +14,7 @@ public class SpecialEffectsHelper : MonoBehaviour
 	private static SpecialEffectsHelper instance;
 
 	public UnityEngine.UI.Image wrongPathImage;
+	public UnityEngine.UI.Image skullImage;
 	public Texture2D lightNingTexture;
 
     public Transform lightningBolt;
@@ -26,7 +28,7 @@ public class SpecialEffectsHelper : MonoBehaviour
 	public ParticleSystem doubleJumpEffect;
 	public ParticleSystem dustEffect;
 	public ParticleSystem burstBubbleEffect;
-	public ParticleSystem startsEffect;
+	public Transform startRespawnEffect;
 	public ParticleSystem dieAndSplitEffect;
 	public ParticleSystem waterSplashEffect;
 	public ParticleSystem coinBurstEffect;
@@ -153,8 +155,8 @@ public class SpecialEffectsHelper : MonoBehaviour
 		return instantiate(invincibilityEffect, position);
 	}
 	
-	public ParticleSystem PlayStarsEffect(Vector3 position) {
-		return instantiate(startsEffect, position);
+	public Transform PlayStartRespawnEffect(Vector3 position) {
+		return instantiateTransform(startRespawnEffect, position);
 	}
 
 	public ParticleSystem PlayTouchGroundEffect(Vector3 position) {
@@ -360,9 +362,14 @@ public class SpecialEffectsHelper : MonoBehaviour
 			
 	}
 
-	public void ShowWrongPathImage() {
-		if(wrongPathImage!=null) {
+	public void ShowWrongPathImage(int remainingAttempts) {
+		if(wrongPathImage!=null && skullImage!=null) {
+
+			skullImage.enabled = true;
 			wrongPathImage.enabled = true;
+
+			GUIManager.Instance.ShowNumWrongPaths(remainingAttempts);
+
 			AutoRotate rotate = wrongPathImage.GetComponent<AutoRotate>();
 			if(rotate!=null) {
 				rotate.enabled = true;
@@ -375,6 +382,8 @@ public class SpecialEffectsHelper : MonoBehaviour
 	IEnumerator HideWrongPathImage(AutoRotate rotate) {
 		yield return new WaitForSeconds(1.0f);
 		wrongPathImage.enabled = false;
+		skullImage.enabled = false;
+		GUIManager.Instance.HideNumWrongPaths();
 		if(rotate!=null) {
 			rotate.enabled = false;
 		}

@@ -34,6 +34,9 @@ namespace MoreMountains.CorgiEngine
 		/// <param name="player">Player.</param>
 		public virtual void SpawnPlayer(Character player)
 		{
+			Vector3 pos = transform.position;
+			pos.y = 0f;
+			SpecialEffectsHelper.Instance.PlayStartRespawnEffect(pos);
 			player.RespawnAt(transform, FacingDirection);
 			
 			foreach(Respawnable listener in _listeners)

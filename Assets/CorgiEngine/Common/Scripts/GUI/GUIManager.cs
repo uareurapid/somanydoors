@@ -34,6 +34,8 @@ namespace MoreMountains.CorgiEngine
 		/// the level display
 		public Text LevelText;
 
+		//how many times i took the wrong path
+		public Text numWrongPathsText;
 
 		public Text pauseText;
 
@@ -64,6 +66,15 @@ namespace MoreMountains.CorgiEngine
 	    protected virtual void Start()
 		{
 			RefreshPoints();
+		}
+
+		public void ShowNumWrongPaths(int num) {
+			numWrongPathsText.text = string.Format("{0}", num);
+			numWrongPathsText.enabled = true;
+		}
+
+		public void HideNumWrongPaths() {
+			numWrongPathsText.enabled = false;
 		}
 
 	    /// <summary>

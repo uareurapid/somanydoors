@@ -21,7 +21,6 @@ GameObject:
   - component: {fileID: 224259660709358802}
   - component: {fileID: 222614893004302630}
   - component: {fileID: 114217564250712002}
-  - component: {fileID: 114244036756364850}
   m_Layer: 5
   m_Name: cross_wrong
   m_TagString: Untagged
@@ -56,19 +55,6 @@ MonoBehaviour:
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
---- !u!114 &114244036756364850
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1332986205404594}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b6e40036cb64e54b8c49db07be5c79f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  RotationSpace: 1
-  RotationSpeed: {x: 0, y: 200, z: 0}
 --- !u!222 &222614893004302630
 CanvasRenderer:
   m_ObjectHideFlags: 1
