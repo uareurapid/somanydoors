@@ -99,7 +99,7 @@ public class HealthManager : MonoBehaviour {
 		numWrongPaths += 1;
 		if(numWrongPaths == maxWrongPaths) {
 			TakeOAllLifes();
-			isDying = true;
+			//isDying = true; WRONG! check LevelManager.KillPlayer()
 		}
 	}
 

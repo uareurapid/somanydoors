@@ -85,13 +85,16 @@ public class Door : MonoBehaviour {
 
 				HealthManager.Instance.incrementWrongPathCounter();
 				int numRemainingTries = HealthManager.Instance.getRemainingNumWrongPaths();
-				if(numRemainingTries == 0) {
+				if(numRemainingTries <= 0) {
 
+					
 					Character character = col.GetComponent<Character>();
 					if (character != null)
 					{
+						Debug.Log("KILL PLAYER NOW");
 						LevelManager.Instance.KillPlayer(character);
 					}
+					else Debug.Log("FUCK ME");
 				}
 				else {
 					SpecialEffectsHelper.Instance.ShowWrongPathImage(numRemainingTries);

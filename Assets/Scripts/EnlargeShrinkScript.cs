@@ -71,7 +71,6 @@ public class EnlargeShrinkScript : MonoBehaviour {
 				}
 				else if(doBoth && !enlarge) {
 					enlarge = true;
-					Debug.Log("START ENLARGING!!!!!!!");
 					//Enlarge();
 				}
 				

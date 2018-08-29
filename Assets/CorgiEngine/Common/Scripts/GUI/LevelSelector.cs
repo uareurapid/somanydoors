@@ -47,10 +47,19 @@ namespace MoreMountains.CorgiEngine
 		/// </summary>
 	    public virtual void RestartLevel()
 		{
+			string currentScene = SceneManager.GetActiveScene().name;
 			SoundEffectsHelper.Instance.PlayUiSettingsSound();
 			// we trigger an unPause event for the GameManager (and potentially other classes)
 			MMEventManager.TriggerEvent (new CorgiEngineEvent (CorgiEngineEventTypes.UnPause));
-			LoadingSceneManager.LoadScene(LevelName !=null ? LevelName : SceneManager.GetActiveScene().name);
+			
+			if(LevelName!=null && !LevelName.Equals(currentScene)) {
+				//level name is wrong on the editor, use scene name instead
+				LoadingSceneManager.LoadScene(currentScene);
+			}
+			else {
+				LoadingSceneManager.LoadScene(LevelName !=null ? LevelName : currentScene);
+			}
+
 	    }
 		
 	}

@@ -1097,13 +1097,13 @@ Prefab:
     - target: {fileID: 114120727690754256, guid: fca3110d9ca424f41811bd5baf5ed414,
         type: 2}
       propertyPath: RespawnDelay
-      value: 2
+      value: 2.3
       objectReference: {fileID: 0}
     - target: {fileID: 114261028337776662, guid: fca3110d9ca424f41811bd5baf5ed414,
         type: 2}
       propertyPath: startRespawnEffect
       value: 
-      objectReference: {fileID: 4946958283809232, guid: d87323f7261fb4b81b165b41474ec496,
+      objectReference: {fileID: 4986704612498796, guid: 14a4e3c65ec794dbeaee27d4d2313fd2,
         type: 2}
     m_RemovedComponents:
     - {fileID: 114085544196158908, guid: fca3110d9ca424f41811bd5baf5ed414, type: 2}
@@ -2943,7 +2943,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 4486.3994, y: -55.679703}
+  m_AnchoredPosition: {x: 4486.3994, y: -55.679688}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &344455435
@@ -5916,6 +5916,11 @@ Prefab:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.size
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
       propertyPath: m_LocalPosition.x
       value: -5.22
@@ -5983,7 +5988,17 @@ Prefab:
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
       propertyPath: speechInterval
-      value: 2
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[2]
+      value: Choose wisely
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[3]
+      value: Remember it!
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
@@ -6289,7 +6304,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 4, y: -55.679695}
+  m_AnchoredPosition: {x: 4, y: -55.679688}
   m_SizeDelta: {x: -0.00012207031, y: 0.00012207031}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &838588716
@@ -7182,7 +7197,7 @@ SpriteRenderer:
   m_SortingLayerID: 1795597123
   m_SortingLayer: 4
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 75056a51b78344a6ca7f97bb11b4c1f2, type: 3}
+  m_Sprite: {fileID: 21300002, guid: f2dda840d2cde4448b3cf1cb87fb80ce, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12207,7 +12222,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00018310547, y: 0.000091552734}
+  m_AnchoredPosition: {x: 0.00018310547, y: 0.00012207031}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1569571014
@@ -19166,7 +19181,7 @@ SpriteRenderer:
   m_SortingLayerID: -1620175883
   m_SortingLayer: -1
   m_SortingOrder: 3
-  m_Sprite: {fileID: 21300000, guid: 75056a51b78344a6ca7f97bb11b4c1f2, type: 3}
+  m_Sprite: {fileID: 21300002, guid: f2dda840d2cde4448b3cf1cb87fb80ce, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -19530,6 +19545,11 @@ Prefab:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.size
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
       propertyPath: m_LocalPosition.x
       value: -6.61
@@ -19576,6 +19596,16 @@ Prefab:
         type: 2}
       propertyPath: speechInterval
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[2]
+      value: Through the portals or the platforms
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[1]
+      value: Make your path to the final door
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 17d526c0929804e199add8985a41f4b2, type: 2}

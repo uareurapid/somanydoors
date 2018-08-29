@@ -428,11 +428,11 @@
      <None Include="Assets\CorgiEngine\PostProcessing\Resources\Shaders\ColorGrading.cginc" />
      <None Include="Assets\CorgiEngine\PostProcessing\Resources\Shaders\AmbientOcclusion.cginc" />
      <None Include="Assets\CorgiEngine\PostProcessing\Editor Resources\Monitors\WaveformCompute.compute" />
- <Reference Include="Unity.PackageManagerUI.Editor">
- <HintPath>/Users/paulocristo/workspace/SEVERAL_GAME_RELATED_CONTENT/2DPlatforms/SoManyDoors/Library/ScriptAssemblies/Unity.PackageManagerUI.Editor.dll</HintPath>
- </Reference>
  <Reference Include="UnityEditor.StandardEvents">
  <HintPath>/Users/paulocristo/workspace/SEVERAL_GAME_RELATED_CONTENT/2DPlatforms/SoManyDoors/Library/ScriptAssemblies/UnityEditor.StandardEvents.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.PackageManagerUI.Editor">
+ <HintPath>/Users/paulocristo/workspace/SEVERAL_GAME_RELATED_CONTENT/2DPlatforms/SoManyDoors/Library/ScriptAssemblies/Unity.PackageManagerUI.Editor.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.AIModule">
  <HintPath>/Applications/Unity/Unity.app/Contents/Managed/UnityEngine/UnityEngine.AIModule.dll</HintPath>

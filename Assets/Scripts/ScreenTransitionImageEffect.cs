@@ -137,7 +137,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 			if(startClosed && isOpening) {
 
 				if(maskValue > 0f) {
-					maskValue -= 0.5f * Time.fixedDeltaTime * speedFactor;
+					maskValue -= 0.55f * Time.fixedDeltaTime * speedFactor;
 				}
 				else {
 					isDone = true;
@@ -149,7 +149,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 			else if(isClosing) {
 				UICameraElements.SetActive(false);
 				if(maskValue < 1f) {
-					maskValue += 0.5f * Time.fixedDeltaTime * speedFactor;
+					maskValue += 0.55f * Time.fixedDeltaTime * speedFactor;
 				}
 				else {
 					isDone = true;

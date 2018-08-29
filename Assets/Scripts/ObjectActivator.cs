@@ -218,7 +218,7 @@ public class ObjectActivator : MonoBehaviour {
 	}
 
 	void OnTriggerEnter2D(Collider2D other) {
-		Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
+		//Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
         if(other.gameObject.CompareTag(colliderObjectTag)) {
 			PrepareEnterActions();
         }
@@ -226,7 +226,7 @@ public class ObjectActivator : MonoBehaviour {
     }
 
 	void OnCollisionEnter2D(Collision2D other) {
-		Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
+		//Debug.Log("THIS TAG: " + colliderObjectTag + " OTHER TAG: " + other.gameObject.tag);
         if(other.gameObject.CompareTag(colliderObjectTag)) {
 			PrepareEnterActions();
         }
