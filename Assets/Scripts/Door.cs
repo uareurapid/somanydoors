@@ -73,6 +73,20 @@ public class Door : MonoBehaviour {
 				}
 				OpenDoor();	
 			}
+			// Do the same for the start door, 
+			else if(isStartDoor) {
+				if(portal!=null) {
+						portal.SetActive(true);
+						StartCoroutine(HidePortal());
+					}
+			}
+			//the final door always have portal active, so we hide it on collision
+			else if(isFinalDoor) {
+				if(portal!=null) {
+					portal.SetActive(false);
+				
+				}
+			}
 
 			//BAD one??
 			if (badDoor)
@@ -110,6 +124,7 @@ public class Door : MonoBehaviour {
 
 				GameObject obj= GameObject.FindGameObjectWithTag("NiceText");
 				if(gameObject!=null) {
+					obj.GetComponent<EnlargeShrinkScript>().percentage = 10f;//reduce programatically
 					UnityEngine.UI.Image image = obj.GetComponent<UnityEngine.UI.Image>();
 					image.enabled = true;
 					StartCoroutine(HideNiceText(image));
