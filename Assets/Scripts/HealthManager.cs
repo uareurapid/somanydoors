@@ -20,13 +20,18 @@ public class HealthManager : MonoBehaviour {
 	//avoid kill when being killed already
 	// Use this for initialization
 	void Start () {
+
+		InitPlayerHealth();
+	}
+
+	public void InitPlayerHealth() {
+
 		numLifes = MAX_NUM_LIFES;
 		numWrongPaths = 0;
 		//ReviveAllLifes();
 		UpdateNumLifes();
 		UpdateNumDeaths();
 	}
-
 	void Awake()
 	{
 		// Register the singleton
@@ -74,7 +79,7 @@ public class HealthManager : MonoBehaviour {
 		numDeathsText.text = string.Format("x {0}", numDeaths);
 	}
 
-	private void ResetWrongPaths() {
+	public void ResetWrongPaths() {
 		numWrongPaths = maxWrongPaths; 
 		//RESET THIS ONE
 	}
@@ -98,8 +103,8 @@ public class HealthManager : MonoBehaviour {
 	public void incrementWrongPathCounter(){
 		numWrongPaths += 1;
 		if(numWrongPaths == maxWrongPaths) {
-			TakeOAllLifes();
-			//isDying = true; WRONG! check LevelManager.KillPlayer()
+			TakeOneLife();
+			ResetWrongPaths();
 		}
 	}
 

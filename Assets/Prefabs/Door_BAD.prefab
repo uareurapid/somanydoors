@@ -62,7 +62,7 @@ GameObject:
   m_Layer: 0
   m_Name: Door_BAD
   m_TagString: Untagged
-  m_Icon: {fileID: 3936346786652291628, guid: 0000000000000000d000000000000000, type: 0}
+  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -153,6 +153,7 @@ MeshRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RenderingLayerMask: 4294967295
   m_Materials:
   - {fileID: 2100000, guid: 61165c170c0b97c48a9bf5be5ee0f5b6, type: 3}
   m_StaticBatchInfo:
@@ -252,7 +253,10 @@ MonoBehaviour:
   lightningSign: {fileID: 1080298811494610}
   numberSign: {fileID: 1754874397922258}
   openDoorSprite: {fileID: 21300000, guid: 5e2e2f39fb10b43249c29417b74bb2d1, type: 3}
+  portal: {fileID: 0}
   showSignDuration: 1.3
+  showPortalDuration: 2.5
+  isLastBeforeFinal: 0
 --- !u!114 &114257460367744784
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -338,6 +342,7 @@ MonoBehaviour:
   repeatCycleAfterDelay: 0
   isController: 0
   controllerSwitchDelay: 0.5
+  callControllerAfterTimes: 2
 --- !u!114 &114934512212956988
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -363,6 +368,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RenderingLayerMask: 4294967295
   m_Materials:
   - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
@@ -407,6 +413,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RenderingLayerMask: 4294967295
   m_Materials:
   - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
@@ -451,6 +458,7 @@ SpriteRenderer:
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
+  m_RenderingLayerMask: 4294967295
   m_Materials:
   - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:

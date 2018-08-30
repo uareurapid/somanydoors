@@ -540,6 +540,7 @@ namespace MoreMountains.CorgiEngine
 			{
 				Debug.Log("DEBUG SPAWN: " + CurrentCheckPoint.gameObject.tag);
 				CurrentCheckPoint.SpawnPlayer(Players[0]);
+				SoundEffectsHelper.Instance.PlayReplaySound();
 				EnablePlayerChildren(Players[0]);
 				HealthManager.Instance.WakeUpFromTheDeaths();
 			}			

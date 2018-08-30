@@ -82,6 +82,7 @@ public class Door : MonoBehaviour {
 			}
 			//the final door always have portal active, so we hide it on collision
 			else if(isFinalDoor) {
+				SoundEffectsHelper.Instance.PlaySuccessSound();
 				if(portal!=null) {
 					portal.SetActive(false);
 				
@@ -111,6 +112,9 @@ public class Door : MonoBehaviour {
 					else Debug.Log("FUCK ME");
 				}
 				else {
+					if(numRemainingTries <= 2) {
+						SoundEffectsHelper.Instance.PlayDangerAlarmSound();
+					}
 					SpecialEffectsHelper.Instance.ShowWrongPathImage(numRemainingTries);
 					StartCoroutine(HideSkull());
 				}

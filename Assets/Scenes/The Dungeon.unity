@@ -7634,8 +7634,8 @@ GameObject:
   - component: {fileID: 661806779}
   - component: {fileID: 661806780}
   - component: {fileID: 661806781}
-  - component: {fileID: 661806782}
   - component: {fileID: 661806783}
+  - component: {fileID: 661806782}
   m_Layer: 0
   m_Name: Scripts
   m_TagString: Untagged
@@ -7745,15 +7745,16 @@ MonoBehaviour:
   waterSplashSound: {fileID: 0}
   checkpointSound: {fileID: 0}
   electricitySound: {fileID: 0}
-  replaySound: {fileID: 0}
+  replaySound: {fileID: 8300000, guid: f35887143ea3f4408ab88562212d1248, type: 3}
   settingsSound: {fileID: 0}
   countdownSound: {fileID: 0}
-  powerupSound: {fileID: 0}
+  powerupSound: {fileID: 8300000, guid: fa398a8800b8940899fbfa56a66360d4, type: 3}
   landingSound: {fileID: 0}
   flipTimeSound: {fileID: 0}
-  successSound: {fileID: 0}
+  successSound: {fileID: 8300000, guid: 11edd5ad1cd3c4bda8d290f4577f506c, type: 3}
   moveUISound: {fileID: 0}
   teleportSound: {fileID: 8300000, guid: 993b35423f09344248e9421acabbaced, type: 3}
+  dangerAlarmSound: {fileID: 8300000, guid: 70facb0b6487142669d9d418319c0e37, type: 3}
   openGoodDoorSound: {fileID: 8300000, guid: af60aaf0fc5e14e38957fd6421477895, type: 3}
   openBadDoorSound: {fileID: 8300000, guid: 1fbb9e908db924ba2955267c4f4a13e9, type: 3}
   gameOverPanelSound: {fileID: 0}

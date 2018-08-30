@@ -30,6 +30,8 @@ public class SoundEffectsHelper : MonoBehaviour
 	public AudioClip moveUISound;
 	public AudioClip teleportSound;
 
+	public AudioClip dangerAlarmSound;
+
 	public AudioClip openGoodDoorSound;
 	public AudioClip openBadDoorSound;
 
@@ -114,6 +116,7 @@ public class SoundEffectsHelper : MonoBehaviour
 		MakeSound(bounceSound);
 	}
 
+	//reached final door
 	public void PlaySuccessSound()
 	{
 		MakeSound(successSound);
@@ -165,6 +168,7 @@ public class SoundEffectsHelper : MonoBehaviour
 		MakeSound(waterSplashSound);
 	}
 
+	//spawn again sound
 	public void PlayReplaySound()
 	{
 		MakeSound(replaySound);
@@ -183,6 +187,11 @@ public class SoundEffectsHelper : MonoBehaviour
 	public void PlayElectricitySound()
 	{
 		MakeSound(electricitySound);
+	}
+
+	//danger zone, less than 2 wrong moves
+	public void PlayDangerAlarmSound() {
+		MakeSound(dangerAlarmSound);
 	}
 
 	public void PlayFlipTimeSound()

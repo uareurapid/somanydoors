@@ -36,7 +36,11 @@ namespace MoreMountains.CorgiEngine
 		{
 			Vector3 pos = transform.position;
 			pos.y = 0f;
+
+			SoundEffectsHelper.Instance.PlayReplaySound();
 			SpecialEffectsHelper.Instance.PlayStartRespawnEffect(pos);
+			HealthManager.Instance.InitPlayerHealth();
+
 			player.RespawnAt(transform, FacingDirection);
 			
 			foreach(Respawnable listener in _listeners)
