@@ -1,21 +1,14 @@
 ﻿<Properties StartupConfiguration="{7C747C44-97CF-E3B5-8DAC-DD98F8B64374}|Unit Tests">
-  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="MonoDevelop.Default" />
-  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/SoundEffectsHelper.cs">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/ScreenTransitionImageEffect.cs">
     <Files>
-      <File FileName="Assets/Scripts/SoundEffectsHelper.cs" Line="31" Column="2" />
-      <File FileName="Assets/Scripts/EnlargeShrinkScript.cs" Line="1" Column="1" />
       <File FileName="Assets/CorgiEngine/Common/Scripts/Agents/Damage/KillPlayerOnTouch.cs" Line="34" Column="33" />
-      <File FileName="Assets/Scripts/SpecialEffectsHelper.cs" Line="159" Column="30" />
-      <File FileName="Assets/Scripts/DSPixelPerfectCamera.cs" Line="45" Column="38" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/GameManager.cs" Line="19" Column="3" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/LevelManager.cs" Line="457" Column="64" />
-      <File FileName="Assets/Scripts/PlayerHealth.cs" Line="1" Column="1" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/Spawn/CheckPoint.cs" Line="38" Column="14" />
-      <File FileName="Assets/Scripts/HealthManager.cs" Line="102" Column="60" />
-      <File FileName="Assets/Scripts/Door.cs" Line="83" Column="74" />
-      <File FileName="Assets/Scripts/ObjectActivator.cs" Line="229" Column="5" />
-      <File FileName="Assets/CorgiEngine/Common/Scripts/GUI/LevelSelector.cs" Line="59" Column="10" />
-      <File FileName="Assets/Scripts/ScreenTransitionImageEffect.cs" Line="152" Column="23" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/Environment/FallingPlatform.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/ResetableGravityScale.cs" Line="13" Column="4" />
+      <File FileName="Assets/Scripts/HealthManager.cs" Line="102" Column="43" />
+      <File FileName="Assets/Scripts/ResetBehaviourScript.cs" Line="1" Column="1" />
+      <File FileName="Assets/Scripts/ResetableBehaviours.cs" Line="66" Column="1" />
+      <File FileName="Assets/CorgiEngine/Common/Scripts/Managers/LevelManager.cs" Line="471" Column="33" />
+      <File FileName="Assets/Scripts/ScreenTransitionImageEffect.cs" Line="1" Column="1" />
     </Files>
   </MonoDevelop.Ide.Workbench>
   <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />

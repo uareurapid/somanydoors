@@ -5366,7 +5366,8 @@ MonoBehaviour:
   doubleJumpEffect: {fileID: 0}
   dustEffect: {fileID: 0}
   burstBubbleEffect: {fileID: 0}
-  startRespawnEffect: {fileID: 0}
+  startRespawnEffect: {fileID: 4946958283809232, guid: d87323f7261fb4b81b165b41474ec496,
+    type: 2}
   dieAndSplitEffect: {fileID: 198673920882736984, guid: 428778c6baa0e4372b5fefbb3285d1ee,
     type: 2}
   waterSplashEffect: {fileID: 0}
@@ -5404,7 +5405,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad806935b76774259bf8ff66a02f7ad7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  life: {fileID: 1222893671}
+  life:
+  - {fileID: 1222893675}
+  - {fileID: 1222893674}
+  - {fileID: 1222893671}
   numLifesText: {fileID: 1222893673}
   numDeathsText: {fileID: 1222893672}
   SecondaryUICamera: {fileID: 1339389571}
@@ -5581,7 +5585,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0009460449, y: 0.00018310547}
+  m_AnchoredPosition: {x: -0.00091552734, y: 0.00018310547}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &662160550
@@ -10927,6 +10931,18 @@ MonoBehaviour:
     type: 2}
   m_PrefabInternal: {fileID: 1222893669}
   m_Script: {fileID: 708705254, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+--- !u!114 &1222893674 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114031267742970400, guid: 039b37d20152f404a874158abf5732e9,
+    type: 2}
+  m_PrefabInternal: {fileID: 1222893669}
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+--- !u!114 &1222893675 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114126925602605008, guid: 039b37d20152f404a874158abf5732e9,
+    type: 2}
+  m_PrefabInternal: {fileID: 1222893669}
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
 --- !u!1001 &1231697348
 Prefab:
   m_ObjectHideFlags: 0
@@ -15571,7 +15587,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00021362305, y: 0.000091552734}
+  m_AnchoredPosition: {x: 0.00018310547, y: 0.000091552734}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1895605352

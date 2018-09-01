@@ -7682,7 +7682,8 @@ MonoBehaviour:
   doubleJumpEffect: {fileID: 0}
   dustEffect: {fileID: 0}
   burstBubbleEffect: {fileID: 0}
-  startRespawnEffect: {fileID: 0}
+  startRespawnEffect: {fileID: 4986704612498796, guid: 14a4e3c65ec794dbeaee27d4d2313fd2,
+    type: 2}
   dieAndSplitEffect: {fileID: 198673920882736984, guid: 428778c6baa0e4372b5fefbb3285d1ee,
     type: 2}
   waterSplashEffect: {fileID: 0}
@@ -7720,7 +7721,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad806935b76774259bf8ff66a02f7ad7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  life: {fileID: 1971616561}
+  life:
+  - {fileID: 1971616566}
+  - {fileID: 1971616565}
+  - {fileID: 1971616561}
   numLifesText: {fileID: 1971616563}
   numDeathsText: {fileID: 1971616562}
   SecondaryUICamera: {fileID: 224715740}
@@ -10483,7 +10487,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00021362305, y: 0.000091552734}
+  m_AnchoredPosition: {x: 0.00018310547, y: 0.000091552734}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &878503520
@@ -18913,7 +18917,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0009460449, y: 0.00018310547}
+  m_AnchoredPosition: {x: -0.00091552734, y: 0.00018310547}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1686512462
@@ -21830,6 +21834,18 @@ MonoBehaviour:
     type: 2}
   m_PrefabInternal: {fileID: 1971616559}
   m_Script: {fileID: 708705254, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+--- !u!114 &1971616565 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114031267742970400, guid: 039b37d20152f404a874158abf5732e9,
+    type: 2}
+  m_PrefabInternal: {fileID: 1971616559}
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+--- !u!114 &1971616566 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114126925602605008, guid: 039b37d20152f404a874158abf5732e9,
+    type: 2}
+  m_PrefabInternal: {fileID: 1971616559}
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
 --- !u!1001 &1988742394
 Prefab:
   m_ObjectHideFlags: 0

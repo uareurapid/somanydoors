@@ -6,7 +6,7 @@ using MoreMountains.CorgiEngine;
 public class HealthManager : MonoBehaviour {
 
 	private static HealthManager instance;
-	public UnityEngine.UI.Image life;
+	public UnityEngine.UI.Image [] life;
 	public UnityEngine.UI.Text numLifesText;
 	public UnityEngine.UI.Text numDeathsText;
 	public GameObject SecondaryUICamera;
@@ -89,6 +89,32 @@ public class HealthManager : MonoBehaviour {
 	}
 
 	void UpdateNumLifes() {
+		if(numLifes == MAX_NUM_LIFES) {
+			foreach(UnityEngine.UI.Image image in life) {
+				image.enabled = true;
+			}
+		}
+		else if(numLifes == MAX_NUM_LIFES - 1) { //2
+			life[0].enabled = true;
+			life[1].enabled = true;
+			life[2].enabled = false;
+
+			Debug.Log("NUM LIFES IS: " + life[2].enabled);
+		}
+		else if(numLifes == 1) {
+
+			life[0].enabled = true;
+			life[1].enabled = false;
+			life[2].enabled = false;
+		}
+		else {
+			//0
+			foreach(UnityEngine.UI.Image image in life) {
+				image.enabled = false;
+			}
+		}
+
+		
 		numLifesText.text = string.Format("x {0}", numLifes);
 	}
 
