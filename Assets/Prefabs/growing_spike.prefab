@@ -23,6 +23,7 @@ GameObject:
   - component: {fileID: 95846594290750300}
   - component: {fileID: 68948137793126068}
   - component: {fileID: 114499713214815986}
+  - component: {fileID: 114124372417436408}
   m_Layer: 0
   m_Name: growing_spike
   m_TagString: Untagged
@@ -81,6 +82,17 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &114124372417436408
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1155133567765628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1367938531cdb4b808cbcdf112f960cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &114499713214815986
 MonoBehaviour:
   m_ObjectHideFlags: 1

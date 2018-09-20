@@ -20,6 +20,8 @@ namespace MoreMountains.CorgiEngine
 
 	    protected List<Respawnable> _listeners;
 
+		//an image/text to activate show
+		public GameObject checkPointImageObject; 
 	    /// <summary>
 	    /// Initializes the list of listeners
 	    /// </summary>
@@ -39,7 +41,7 @@ namespace MoreMountains.CorgiEngine
 
 			SoundEffectsHelper.Instance.PlayReplaySound();
 			SpecialEffectsHelper.Instance.PlayStartRespawnEffect(pos);
-			HealthManager.Instance.InitPlayerHealth();
+			HealthManager.Instance.ResetWrongPaths();
 
 			player.RespawnAt(transform, FacingDirection);
 			
@@ -68,6 +70,18 @@ namespace MoreMountains.CorgiEngine
 			if (LevelManager.Instance == null) { return; }
 
 			LevelManager.Instance.SetCurrentCheckpoint(this);
+
+			//show "CheckPointImage" image
+			if(checkPointImageObject!=null) {
+				SoundEffectsHelper.Instance.PlayPowerupSound(); //TODO make a proper sound for this
+				checkPointImageObject.SetActive(true);
+				_reached = true;
+			}
+		}
+
+		IEnumerator HideCheckPointImageObject() {
+			yield return new WaitForSeconds(3.5f);
+			checkPointImageObject.SetActive(false);
 		}
 
 		/// <summary>

@@ -45,12 +45,12 @@ namespace MoreMountains.CorgiEngine
 	    /// <param name="collider">Collider.</param>
 	    protected override void OnTriggerEnter2D(Collider2D collider)
 		{
-			Debug.Log("OnTriggerEnter2D --->");
+			//Debug.Log("OnTriggerEnter2D --->");
 			if (Destination == null) return;
 			// if the object that collides with the teleporter is on its ignore list, we do nothing and exit.
 			if (_ignoreList.Contains(collider.transform))
 			{
-				Debug.Log("OnTriggerEnter2D return --->");
+				//Debug.Log("OnTriggerEnter2D return --->");
 				return;
 			}			
 

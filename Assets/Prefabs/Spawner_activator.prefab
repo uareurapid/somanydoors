@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1471146504258704}
+  m_IsPrefabParent: 1
+--- !u!1 &1271127905469992
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 4821406167627392}
+  - component: {fileID: 114592520824223872}
+  - component: {fileID: 114746865884708854}
+  m_Layer: 0
+  m_Name: Spawner_growing_spike
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &1471146504258704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 4358160576574230}
+  - component: {fileID: 61095832616870688}
+  - component: {fileID: 114403434488536568}
+  m_Layer: 0
+  m_Name: Spawner_activator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4358160576574230
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1471146504258704}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -5.84, y: -7.03, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4821406167627392}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &4821406167627392
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1271127905469992}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4358160576574230}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &61095832616870688
+BoxCollider2D:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1471146504258704}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.3, y: 0.03}
+  m_EdgeRadius: 0
+--- !u!114 &114403434488536568
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1471146504258704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d25d3ffab07754d4b8cdac0d21253213, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectsToActivate:
+  - {fileID: 1271127905469992}
+  onlyStartMovement: 0
+  onlyActivate: 1
+  enableEnemyScript: 0
+  enableCollider2D: 0
+  enableGravityScale: 0
+  isNextLevelActivator: 0
+  makeExplode: 0
+  isBossActivator: 0
+  activateGun: 0
+  enableImmediatellyAfterDelay: 0
+  delay: 0
+  onlyEnableAnimation: 0
+  onlyMakeShake: 0
+  colliderObjectTag: Player
+--- !u!114 &114592520824223872
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1271127905469992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cebde274b15664c11b57d347bf1e6b11, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spawnTime: 1
+  spawnDelay: 1
+  initialSpawnTime: 1
+  initialSpawnDelay: 1
+  enemies:
+  - {fileID: 1155133567765628, guid: 53df60ab8d0de45e6bc95eee67ce9a39, type: 2}
+  canAcceptAdditions: 0
+  spawnedParent: {fileID: 0}
+  spawnReferencePoint: {fileID: 0}
+  yDistanceToReferencePoint: 0
+  thumbnails: []
+  canSpawn: 1
+  spawnOnlyIfVisible: 0
+  spawnOnlyIfInVisible: 0
+  spawnAtStart: 1
+  zIndex: 0
+  isClockSpawner: 0
+  isHealthSpawner: 0
+  maxSpawningSpeedIncreaseTimes: 4
+  maxSpawnsSameTime: 1
+  minSpawnsSameTime: 1
+  marginUp: 0
+  marginDown: 0
+  marginLeft: 0
+  marginRight: 0
+  maxSpawns: 1
+  maxSpawnsInScene: 20
+  cameraFollowSpawned: 0
+  affectedByIncreaseFactor: 0
+  increaseSpeedFactor: 1.5
+  increaseSpawningFactor: 1.5
+--- !u!114 &114746865884708854
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1271127905469992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e03dd92567a6e4c07885e50eda1b48d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  initiallyActive: 0

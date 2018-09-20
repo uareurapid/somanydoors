@@ -21,17 +21,9 @@ public class HealthManager : MonoBehaviour {
 	// Use this for initialization
 	void Start () {
 
-		InitPlayerHealth();
+		ReviveAllLifes();
 	}
 
-	public void InitPlayerHealth() {
-
-		numLifes = MAX_NUM_LIFES;
-		numWrongPaths = 0;
-		//ReviveAllLifes();
-		UpdateNumLifes();
-		UpdateNumDeaths();
-	}
 	void Awake()
 	{
 		// Register the singleton
@@ -80,7 +72,7 @@ public class HealthManager : MonoBehaviour {
 	}
 
 	public void ResetWrongPaths() {
-		numWrongPaths = maxWrongPaths; 
+		numWrongPaths = 0; 
 		//RESET THIS ONE
 	}
 
@@ -135,10 +127,17 @@ public class HealthManager : MonoBehaviour {
 	}
 
 	public int getRemainingNumWrongPaths() {
-		return Mathf.Max(maxWrongPaths - numWrongPaths,0);
+
+		Debug.Log("MAX WRONG PATHS: " + maxWrongPaths + " NUM WRONG PATHS: " + numWrongPaths); 
+		int remaining = maxWrongPaths - numWrongPaths;
+		if(remaining < 0) {
+			remaining = 0;
+		}
+		return remaining;
 	}
 
 	public void ReviveAllLifes() {
+		isDying = false;
 		numWrongPaths = 0;
 		numLifes = MAX_NUM_LIFES;
 		UpdateNumLifes();
@@ -148,6 +147,8 @@ public class HealthManager : MonoBehaviour {
 
 	public void TakeOAllLifes() {
 		numLifes = 0;
+		isDying = true;
+		Debug.Log("PLAYER SHOULD BE DEAD NOW!!");
 		UpdateNumLifes();
 
 	}
@@ -171,7 +172,7 @@ public class HealthManager : MonoBehaviour {
 	}
 
 	public void ShowGameOver(){
-//TODO this line was commented
+		//TODO this line was commented
 		//SecondaryUICamera.GetComponentInChildren<UnityEngine.UI.Text>().text = "Game Over!";
 		StartCoroutine(OpenOutAndShowMenu(2.0f));
 	}

@@ -63,7 +63,7 @@ namespace SoManyDoors
 								savedValue = originalStates.TryGetValue(savedScriptName, out savedValue);
 							}
 							
-							Debug.Log("FOUND ONE: " + scriptName + " now is? " + behaviour.enabled  + " but inititally was: " + savedValue);
+							//Debug.Log("FOUND ONE: " + scriptName + " now is? " + behaviour.enabled  + " but inititally was: " + savedValue);
 							behaviour.enabled = savedValue;
 							break;
 						}

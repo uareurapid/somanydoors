@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using MoreMountains.CorgiEngine;
+using MoreMountains.Tools;
 using SoManyDoors;
 
 public class Door : MonoBehaviour {
@@ -74,20 +75,27 @@ public class Door : MonoBehaviour {
 				OpenDoor();	
 			}
 			// Do the same for the start door, 
-			else if(isStartDoor) {
-				if(portal!=null) {
-						portal.SetActive(true);
-						StartCoroutine(HidePortal());
-					}
-			}
-			//the final door always have portal active, so we hide it on collision
-			else if(isFinalDoor) {
-				SoundEffectsHelper.Instance.PlaySuccessSound();
-				if(portal!=null) {
-					portal.SetActive(false);
-				
+			else if(isStartDoor || isFinalDoor) {
+
+				if (isFinalDoor)
+				{
+					SoundEffectsHelper.Instance.PlaySuccessSound();
 				}
+				if(portal!=null) {
+					portal.SetActive(true);
+					StartCoroutine(HidePortal());
+				}
+
+				
 			}
+			//else if(isFinalDoor) {
+			//	SoundEffectsHelper.Instance.PlaySuccessSound();
+			//	if(portal!=null) {
+			//		portal.SetActive(true);
+			//		StartCoroutine(HidePortal());
+				
+			//	}
+			//}
 
 			//BAD one??
 			if (badDoor)
@@ -106,7 +114,7 @@ public class Door : MonoBehaviour {
 					Character character = col.GetComponent<Character>();
 					if (character != null)
 					{
-						Debug.Log("KILL PLAYER NOW");
+						Debug.Log("KILL PLAYER NOW " + numRemainingTries);
 						LevelManager.Instance.KillPlayer(character);
 					}
 					else Debug.Log("FUCK ME");
@@ -131,6 +139,10 @@ public class Door : MonoBehaviour {
 					obj.GetComponent<EnlargeShrinkScript>().percentage = 10f;//reduce programatically
 					UnityEngine.UI.Image image = obj.GetComponent<UnityEngine.UI.Image>();
 					image.enabled = true;
+					PathMovement path = obj.GetComponent<PathMovement>();
+					if(path!=null) {
+						path.enabled = true;
+					}
 					StartCoroutine(HideNiceText(image));
 				}
 				

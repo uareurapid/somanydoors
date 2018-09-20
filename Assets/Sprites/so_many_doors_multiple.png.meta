@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: 825272401c5ad4844b0fdd99a1434aca
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: so_many_doors_multiple_0
+    21300002: so_many_doors_multiple_1
+    21300004: so_many_doors_multiple_2
+    21300006: so_many_doors_multiple_3
+    21300008: so_many_doors_multiple_4
+    21300010: so_many_doors_multiple_5
+    21300012: so_many_doors_multiple_6
+    21300014: so_many_doors_multiple_7
+    21300016: so_many_doors_multiple_8
+    21300018: so_many_doors_multiple_9
+    21300020: so_many_doors_multiple_10
+    21300022: so_many_doors_multiple_11
+    21300024: so_many_doors_multiple_12
+    21300026: so_many_doors_multiple_13
+    21300028: so_many_doors_multiple_14
+    21300030: so_many_doors_multiple_15
+    21300032: so_many_doors_multiple_16
+    21300034: so_many_doors_multiple_17
+    21300036: so_many_doors_multiple_18
+    21300038: so_many_doors_multiple_19
+    21300040: so_many_doors_multiple_20
+    21300042: so_many_doors_multiple_21
+    21300044: so_many_doors_multiple_22
+    21300046: so_many_doors_multiple_23
+    21300048: so_many_doors_multiple_24
+    21300050: so_many_doors_multiple_25
+    21300052: so_many_doors_multiple_26
+    21300054: so_many_doors_multiple_27
+    21300056: so_many_doors_multiple_28
+    21300058: so_many_doors_multiple_29
+    21300060: so_many_doors_multiple_30
+    21300062: so_many_doors_multiple_31
+    21300064: so_many_doors_multiple_32
+    21300066: so_many_doors_multiple_33
+    21300068: so_many_doors_multiple_34
+    21300070: so_many_doors_multiple_35
+    21300072: so_many_doors_multiple_36
+    21300074: so_many_doors_multiple_37
+    21300076: so_many_doors_multiple_38
+    21300078: so_many_doors_multiple_39
+    21300080: so_many_doors_multiple_40
+    21300082: so_many_doors_multiple_41
+    21300084: so_many_doors_multiple_42
+    21300086: so_many_doors_multiple_43
+    21300088: so_many_doors_multiple_44
+    21300090: so_many_doors_multiple_45
+    21300092: so_many_doors_multiple_46
+    21300094: so_many_doors_multiple_47
+    21300096: so_many_doors_multiple_48
+    21300098: so_many_doors_multiple_49
+    21300100: so_many_doors_multiple_50
+    21300102: so_many_doors_multiple_51
+    21300104: so_many_doors_multiple_52
+    21300106: so_many_doors_multiple_53
+    21300108: so_many_doors_multiple_54
+    21300110: so_many_doors_multiple_55
+    21300112: so_many_doors_multiple_56
+    21300114: so_many_doors_multiple_57
+    21300116: so_many_doors_multiple_58
+    21300118: so_many_doors_multiple_59
+  externalObjects: {}
+  serializedVersion: 5
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -1
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: iPhone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: so_many_doors_multiple_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 349
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a11ce118332b49f996fdf30769ff717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_many_doors_multiple_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 349
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45dfa2f38cd644b62bdea2ccaf78e23b
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_many_doors_multiple_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 185
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45d6684aa34a6474a9069e8353a35c4c
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_many_doors_multiple_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 411d3ca13fad44a3ba929eec78b41267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_many_doors_multiple_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 185
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e720397e1baea44d99bf55ec0a1fa4b9
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: so_many_doors_multiple_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 21
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3203e73af14464f1b86ae92d4e6fc14a
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f87fc089dd0f7480384fb21ee633bac5
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -372,7 +372,7 @@ Transform:
   m_PrefabInternal: {fileID: 1764410053}
   m_GameObject: {fileID: 82555297}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.72, y: 5.67, z: 0}
+  m_LocalPosition: {x: -3.99, y: 5.92, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 572745606}
@@ -3414,7 +3414,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 434870345}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -8.55, y: 6.45, z: 0}
+  m_LocalPosition: {x: -6.24, y: 3.46, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1310524206}
@@ -5053,6 +5053,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ForegroundBar: {fileID: 281822556}
   PlayerID: Player1
+--- !u!1001 &644114475
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: 0.26
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 5.17
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4989062122947220, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+      propertyPath: m_RootOrder
+      value: 15
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 100100000, guid: 318d3eb5711fa42b786ddbe9b27222bf, type: 2}
+  m_IsPrefabParent: 0
 --- !u!1 &644203106
 GameObject:
   m_ObjectHideFlags: 0
@@ -6009,7 +6051,7 @@ Prefab:
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
       propertyPath: speechInterval
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
@@ -6020,6 +6062,11 @@ Prefab:
         type: 2}
       propertyPath: text.Array.data[3]
       value: Remember the path!
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: freezeInterval
+      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
@@ -6389,6 +6436,85 @@ CanvasRenderer:
     type: 2}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 838588714}
+--- !u!1001 &851881928
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: -0.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 5.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_RootOrder
+      value: 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: TextPanel
+      value: 
+      objectReference: {fileID: 1688102490}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: DialogueText
+      value: 
+      objectReference: {fileID: 2040292091}
+    - target: {fileID: 1967936221233992, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_Name
+      value: Tutorial_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1698390472386696, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[0]
+      value: This small thing here is a checkpoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[1]
+      value: It can be used as a restarting point
+      objectReference: {fileID: 0}
+    - target: {fileID: 1967936221233992, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: speechInterval
+      value: 2
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 100100000, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
+  m_IsPrefabParent: 0
 --- !u!1 &867952092
 GameObject:
   m_ObjectHideFlags: 0
@@ -7470,7 +7596,7 @@ Transform:
   m_PrefabInternal: {fileID: 1473963954}
   m_GameObject: {fileID: 1066418769}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.61, y: 2.94, z: 0}
+  m_LocalPosition: {x: -7.72, y: 3.45, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 243671845}
@@ -9621,7 +9747,7 @@ Prefab:
     - target: {fileID: 20875888248013522, guid: 5fc4825c30e6a46268880ce29e2f5b03,
         type: 2}
       propertyPath: orthographic size
-      value: 2
+      value: 7.5
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 114638851099208840, guid: 5fc4825c30e6a46268880ce29e2f5b03, type: 2}
@@ -10023,19 +10149,6 @@ GameObject:
   m_PrefabParentObject: {fileID: 1813943724930132, guid: 5fc4825c30e6a46268880ce29e2f5b03,
     type: 2}
   m_PrefabInternal: {fileID: 1243540802}
---- !u!114 &1291311385
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1291311384}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e1e10c143196a4c30a28ed36549c9328, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pixelsPerUnit: 32
-  verticalUnitsOnScreen: 10
 --- !u!114 &1291311392
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10492,6 +10605,7 @@ GameObject:
   - component: {fileID: 1354695547}
   - component: {fileID: 1354695546}
   - component: {fileID: 1354695545}
+  - component: {fileID: 1354695548}
   m_Layer: 5
   m_Name: NiceText
   m_TagString: NiceText
@@ -10567,6 +10681,55 @@ CanvasRenderer:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1354695543}
+--- !u!114 &1354695548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1354695543}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63c6481b3d023ad4ca3f7cc767733efb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playSoundAtIndexes: 
+  flipSprite: 0
+  flipSpriteX: 0
+  flipSpriteY: 0
+  CycleOption: 2
+  LoopInitialMovementDirection: 0
+  PathElements:
+  - PathElementPosition: {x: 0, y: 0, z: 0}
+    Delay: 0
+  - PathElementPosition: {x: 0, y: 9, z: 0}
+    Delay: 0
+  MovementSpeed: 2
+  AccelerationType: 0
+  Acceleration:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  MinDistanceToGoal: 0.1
 --- !u!1 &1355244292
 GameObject:
   m_ObjectHideFlags: 0
@@ -10599,7 +10762,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 42}
+  m_AnchoredPosition: {x: 0, y: 101}
   m_SizeDelta: {x: 400, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1377127853
@@ -10611,11 +10774,11 @@ Prefab:
     m_Modifications:
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.x
-      value: -7.35
+      value: 0.53
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 3.45
+      value: 2.9
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.z
@@ -10882,7 +11045,7 @@ Transform:
   m_PrefabInternal: {fileID: 1377127853}
   m_GameObject: {fileID: 1402750834}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -7.35, y: 3.45, z: 0}
+  m_LocalPosition: {x: 0.53, y: 2.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1646800592}
@@ -11315,11 +11478,11 @@ Prefab:
     m_Modifications:
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.x
-      value: 0.61
+      value: -7.72
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 2.94
+      value: 3.45
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.z
@@ -13485,7 +13648,7 @@ SpriteRenderer:
   m_SortingLayerID: -1628607475
   m_SortingLayer: 2
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: d8e94c72dee1147bc8e39a8dbf397d55, type: 3}
+  m_Sprite: {fileID: 21300002, guid: 966cac43726824a53b15ef324c8c8820, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14100,7 +14263,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1722858952}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.13, y: -8.77, z: 0}
+  m_LocalPosition: {x: 0.13, y: -8.743, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1220189211}
@@ -19092,11 +19255,11 @@ Prefab:
     m_Modifications:
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.x
-      value: 0.72
+      value: -3.99
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 5.67
+      value: 5.92
       objectReference: {fileID: 0}
     - target: {fileID: 4933648198339844, guid: c3c60aa173c45438184f40c91d0fea06, type: 2}
       propertyPath: m_LocalPosition.z
@@ -19581,7 +19744,7 @@ Prefab:
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
       propertyPath: text.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4343986354892702, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
       propertyPath: m_LocalPosition.x
@@ -19633,12 +19796,22 @@ Prefab:
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
       propertyPath: text.Array.data[2]
-      value: Through the portals or the platforms
+      value: Doors can be used as portals
       objectReference: {fileID: 0}
     - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
         type: 2}
       propertyPath: text.Array.data[1]
       value: Make your path to the final door
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: text.Array.data[3]
+      value: Walk through other platforms
+      objectReference: {fileID: 0}
+    - target: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+        type: 2}
+      propertyPath: freezeInterval
+      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 17d526c0929804e199add8985a41f4b2, type: 2}
@@ -19833,6 +20006,89 @@ CanvasRenderer:
     type: 2}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1804483441}
+--- !u!1 &1825536031
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 1560370960912628, guid: 17d526c0929804e199add8985a41f4b2,
+    type: 2}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 1825536034}
+  - component: {fileID: 1825536033}
+  - component: {fileID: 1825536032}
+  m_Layer: 0
+  m_Name: First_Dialogue
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1825536032
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 61833337901315596, guid: 17d526c0929804e199add8985a41f4b2,
+    type: 2}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1825536031}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.713253, y: 0.04224956}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.07720667, y: 1.0472705}
+  m_EdgeRadius: 0
+--- !u!114 &1825536033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 114485603772118000, guid: 17d526c0929804e199add8985a41f4b2,
+    type: 2}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1825536031}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f884022bf95bf545951c9f38e035176, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  freezePlayer: 1
+  activableMoreThanOnce: 0
+  freezeInterval: 4.5
+  TextPanel: {fileID: 1688102490}
+  TextPanelArrowDown: {fileID: 0}
+  DialogueText: {fileID: 2040292091}
+  colliderTag: Player
+  autoFade: 1
+  text:
+  - Welcome to So Many Doors
+  - "We\xB4ll now teach you how to play"
+  - Touch the question mark blocks!!
+  speechInterval: 2
+--- !u!4 &1825536034
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 4093738239426644, guid: 17d526c0929804e199add8985a41f4b2,
+    type: 2}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1825536031}
+  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -8.32, y: -6.75, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 16
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1829004153
 GameObject:
   m_ObjectHideFlags: 0
@@ -20702,7 +20958,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1934333491
 Transform:
   m_ObjectHideFlags: 0

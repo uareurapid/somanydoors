@@ -156,6 +156,12 @@ Prefab:
       propertyPath: m_Name
       value: End_Door
       objectReference: {fileID: 0}
+    - target: {fileID: 212838857954204408, guid: d69af5c2d9991495f91e164bb4135426,
+        type: 2}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300002, guid: 966cac43726824a53b15ef324c8c8820,
+        type: 3}
     m_RemovedComponents:
     - {fileID: 114906422295676538, guid: d69af5c2d9991495f91e164bb4135426, type: 2}
     - {fileID: 114176207533937584, guid: d69af5c2d9991495f91e164bb4135426, type: 2}
@@ -491,7 +497,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Building
-  locked: 0
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!224 &127782338
@@ -838,7 +844,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The City
-  locked: 0
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!1 &249527144
@@ -1094,7 +1100,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 348520505}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.6200002, y: -2.05, z: 0}
+  m_LocalPosition: {x: -1.6200002, y: -2.19, z: 0}
   m_LocalScale: {x: 0.7, y: 0.19999999, z: 1}
   m_Children: []
   m_Father: {fileID: 2117943170}
@@ -2587,7 +2593,7 @@ GameObject:
   - component: {fileID: 964002521}
   - component: {fileID: 964002522}
   m_Layer: 0
-  m_Name: PE2-The Flood
+  m_Name: PE2-The Night Path
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2724,8 +2730,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d042072253d11428147ba0d074fa39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LevelName: The Flood
-  locked: 0
+  LevelName: The Night Path
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!1 &965346016
@@ -3165,6 +3171,7 @@ MonoBehaviour:
   successSound: {fileID: 0}
   moveUISound: {fileID: 0}
   teleportSound: {fileID: 0}
+  dangerAlarmSound: {fileID: 0}
   openGoodDoorSound: {fileID: 0}
   openBadDoorSound: {fileID: 0}
   gameOverPanelSound: {fileID: 0}
@@ -3427,7 +3434,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1118511871}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.47999978, y: 3.96, z: 0}
+  m_LocalPosition: {x: 0.47999978, y: 3.8, z: 0}
   m_LocalScale: {x: 1.6, y: 0.2, z: 1}
   m_Children: []
   m_Father: {fileID: 2117943170}
@@ -3492,7 +3499,7 @@ GameObject:
   - component: {fileID: 1176147853}
   - component: {fileID: 1176147852}
   m_Layer: 0
-  m_Name: PE_03-The Night Path
+  m_Name: PE_03-The Flood
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3523,7 +3530,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d042072253d11428147ba0d074fa39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LevelName: The Night Path
+  LevelName: The Flood
   locked: 0
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
@@ -3859,7 +3866,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Cave
-  locked: 0
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!1 &1238307591
@@ -4280,7 +4287,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Steps
-  locked: 0
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!50 &1306220299
@@ -4595,7 +4602,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1631633997}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.0299999, y: 0.98, z: 0}
+  m_LocalPosition: {x: 1.0299999, y: 0.82, z: 0}
   m_LocalScale: {x: 1.5, y: 0.19999999, z: 1}
   m_Children: []
   m_Father: {fileID: 2117943170}
@@ -4798,7 +4805,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   LevelName: The Ruins
-  locked: 0
+  locked: 1
   lockedImage: {fileID: 21300000, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
   unlockedImage: {fileID: 21300004, guid: cfc45758233cb45bb81419cd4509b0c1, type: 3}
 --- !u!1 &1781132267

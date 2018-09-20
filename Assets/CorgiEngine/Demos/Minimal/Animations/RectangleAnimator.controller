@@ -827,7 +827,7 @@ AnimatorState:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_Name: idle
-  m_Speed: 0.25
+  m_Speed: 0.2
   m_CycleOffset: 0
   m_Transitions: []
   m_StateMachineBehaviours: []
@@ -1245,9 +1245,7 @@ AnimatorStateMachine:
   - {fileID: 1101000010371896188}
   - {fileID: 1101000013033397714}
   m_EntryTransitions: []
-  m_StateMachineTransitions:
-  - first: {fileID: 110700000}
-    second: []
+  m_StateMachineTransitions: {}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 696, y: 60, z: 0}
   m_EntryPosition: {x: 1284, y: -288, z: 0}

@@ -356,6 +356,7 @@
      <Compile Include="Assets\Scripts\ResetActiveState.cs" />
      <Compile Include="Assets\Scripts\ResetAnimationOneShoot.cs" />
      <Compile Include="Assets\Scripts\ResetBehaviourScript.cs" />
+     <Compile Include="Assets\Scripts\ResetDestroyBehaviour.cs" />
      <Compile Include="Assets\Scripts\Rocket.cs" />
      <Compile Include="Assets\Scripts\Score.cs" />
      <Compile Include="Assets\Scripts\ScoreShadow.cs" />

@@ -84,6 +84,8 @@ namespace SoManyDoors
 
 		private Vector3 initialPosition;
 
+		private int numSpawns = 0;
+
 		void Start()
 		{
 
@@ -97,6 +99,7 @@ namespace SoManyDoors
 			initialPosition = transform.position;
 			theSprite = GetComponent<SpriteRenderer>();
 			spawnIncreaseSpeedCounter = 0;
+			numSpawns = 0;
 			if (spawnAtStart)
 			{
 				EnableSpawn();
@@ -221,7 +224,11 @@ namespace SoManyDoors
 			if (canSpawn)
 			{ //controller.SpawnAllowed() check the number of jellies
 
+				if(maxSpawns > 0 && numSpawns >= maxSpawns) {
 
+					DisableSpawn();
+					return;
+				}
 
 				//just exit if there are too many spawneds in scene
 				if (reachedMaxSpawnsInScene())
@@ -230,7 +237,7 @@ namespace SoManyDoors
 				}//cannot have more than one pickup of the same type in scene
 				 //and if is time attack mode i do not spawn clocks or medicals
 
-				int numSpawns = 1;
+				numSpawns += 1;
 				//if i have 2 different values, get a random between
 				if (minSpawnsSameTime < maxSpawnsSameTime)
 				{
@@ -382,8 +389,7 @@ namespace SoManyDoors
 		{
 			canSpawn = true;
 
-			//set the in the initial position
-			//transform.position = initialPosition;
+			numSpawns = 0;
 
 			InvokeRepeating("Spawn", spawnDelay, spawnTime);
 		}
