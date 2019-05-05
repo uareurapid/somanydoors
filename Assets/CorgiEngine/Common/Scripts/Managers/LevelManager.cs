@@ -632,8 +632,19 @@ namespace MoreMountains.CorgiEngine
 		public void ResetAllBehaviours() {
 			if(objectsToReset!=null) {
 				foreach(ResetBehaviourScript script in objectsToReset) {
-					script.ResetOriginalBehaviour();
+					if(script!=null) {
+						script.ResetOriginalBehaviour();
+						
+					}
+					
 				}
+		    }
+		}
+
+		public void DestroyAllDestroyables() {
+			GameObject[] objs = GameObject.FindGameObjectsWithTag("Destroyable");
+			foreach(GameObject obj in objs) {
+				Destroy(obj);
 			}
 		}
 	}

@@ -67,6 +67,11 @@ namespace SoManyDoors {
 			transform.localPosition = localPositionOnParent;
 		 }
 
+		FallingPlatform plat = GetComponent<FallingPlatform>();
+		if(plat!=null) {
+				plat.OnRevive();
+		}	
+
 		 //enable movement again
 		 /*PathMovement movement = GetComponent<PathMovement>();
 		 if(movement!=null) {

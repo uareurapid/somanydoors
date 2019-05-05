@@ -137,7 +137,7 @@ namespace MoreMountains.CorgiEngine
 			_shaking=false;
 		}
 
-		protected virtual void OnRevive()
+		public virtual void OnRevive()
 		{
 			this.transform.position = _initialPosition;		
 			_timer = TimeBeforeFall;

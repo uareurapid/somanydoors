@@ -30,6 +30,7 @@ TagManager:
   - Impactable
   - NiceText
   - StartDoor
+  - Destroyable
   layers:
   - Default
   - TransparentFX

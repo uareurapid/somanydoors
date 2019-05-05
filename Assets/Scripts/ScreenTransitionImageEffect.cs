@@ -129,6 +129,7 @@ public class ScreenTransitionImageEffect : MonoBehaviour
 		//yield return new WaitForSeconds(1.0f);
 		//only do this when when are closing in, otherwise we see elements going to their original positions
 		LevelManager.Instance.ResetAllBehaviours();
+		LevelManager.Instance.DestroyAllDestroyables();
 	}
 	void FixedUpdate() {
 		if(!isDone) {

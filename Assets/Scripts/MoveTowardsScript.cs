@@ -81,10 +81,16 @@ public class MoveTowardsScript : MonoBehaviour {
 		return;
 	}
 
+	targetPosition = target.position;
+
 	//check conditions to re-enable tracking again
 	if(reachedTarget) {
 		if ((!isVerticalMovent && Mathf.Abs(transform.position.x - targetPosition.x) > 0.1f) || (isVerticalMovent && Mathf.Abs(transform.position.y - targetPosition.y) > 0.1f))
 		{
+			reachedTarget = false;
+		}
+
+		if (Mathf.Abs(transform.position.x - targetPosition.x) > 0.1f || Mathf.Abs(transform.position.y - targetPosition.y) > 0.1f) {
 			reachedTarget = false;
 		}
 	}

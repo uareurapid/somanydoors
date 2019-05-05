@@ -18,6 +18,9 @@ namespace SoManyDoors
 												//the parent of the spawned child
 		public Transform spawnedParent;
 
+		public string spawnedSortingLayer = "";
+		public int spawnedSortingOrder = 0;
+
 		//a reference Object, to spawn at the same location, or calculated!
 		public Transform spawnReferencePoint;
 		//the distance in y to the referece point
@@ -302,6 +305,12 @@ namespace SoManyDoors
 					//the spawned object will have the same rotation of the spawner object itself
 					GameObject nextSpawned = (GameObject)Instantiate(enemies[spawnedIndex], newPosition, enemies[spawnedIndex].transform.rotation);
 
+					//assign specific sorting order and layer
+					SpriteRenderer sprite = nextSpawned.GetComponent<SpriteRenderer>();
+					if(sprite!=null && spawnedSortingLayer!="") {
+						sprite.sortingLayerName = spawnedSortingLayer;
+						sprite.sortingOrder = spawnedSortingOrder;
+					}
 					if (spawnedParent != null)
 					{
 						nextSpawned.transform.parent = spawnedParent;
@@ -378,6 +387,10 @@ namespace SoManyDoors
 			{
 				Spawn();
 			}
+		}
+
+		public void ResetSpawnCounter() {
+			numSpawns = 0;
 		}
 
 		public bool IsSpawningOnHold()

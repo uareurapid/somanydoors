@@ -2,6 +2,7 @@
 using System.Collections;
 using MoreMountains.CorgiEngine;
 using MoreMountains.Tools;
+using SoManyDoors;
 
 public class ObjectActivator : MonoBehaviour {
 
@@ -11,7 +12,7 @@ public class ObjectActivator : MonoBehaviour {
 	public bool enableEnemyScript =  false;
 	public bool enableCollider2D =  false;
 	public bool enableGravityScale =  false;
-
+	public bool activateSpawn = false;
 	public bool isNextLevelActivator = false;
 
 	public bool makeExplode = false;
@@ -23,6 +24,7 @@ public class ObjectActivator : MonoBehaviour {
 	public bool enableImmediatellyAfterDelay = false;
 
 	public float delay = 0f;
+	
 
 
 	public bool onlyEnableAnimation = false;
@@ -72,6 +74,17 @@ public class ObjectActivator : MonoBehaviour {
 					ShakeScript shake = obj.GetComponent<ShakeScript>();
 					if(shake!=null) {
 						shake.StartShaking();
+					}
+			  }
+
+			  if(activateSpawn) {
+
+					SpawnerScript spawner = obj.GetComponent<SpawnerScript>();
+					if(spawner!=null) {
+						spawner.ResetSpawnCounter();
+						spawner.canSpawn = true;
+						spawner.Spawn();
+						
 					}
 			  }
 
