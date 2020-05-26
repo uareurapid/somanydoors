@@ -1,7 +1,5 @@
 fileFormatVersion: 2
 guid: a46d971ae01934916af79f05ddb6d087
-timeCreated: 1453396003
-licenseType: Store
 TextureImporter:
   fileIDToRecycleName:
     21300000: grotto-tiles_0
@@ -44,14 +42,17 @@ TextureImporter:
     21300074: grotto-tiles_37
     21300076: grotto-tiles_38
     21300078: grotto-tiles_39
-  serializedVersion: 2
+  externalObjects: {}
+  serializedVersion: 9
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
+    sRGBTexture: 1
     linearTexture: 0
-    correctGamma: 0
     fadeOut: 0
     borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
     mipMapFadeDistanceStart: 1
     mipMapFadeDistanceEnd: 3
   bumpmap:
@@ -60,37 +61,59 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
   grayScaleToAlpha: 0
-  generateCubemap: 0
+  generateCubemap: 6
   cubemapConvolution: 0
-  cubemapConvolutionSteps: 7
-  cubemapConvolutionExponent: 1.5
   seamlessCubemap: 0
   textureFormat: -3
   maxTextureSize: 2048
   textureSettings:
+    serializedVersion: 2
     filterMode: 0
     aniso: 16
-    mipBias: -1
-    wrapMode: 1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
   nPOTScale: 0
   lightmap: 0
-  rGBM: 0
   compressionQuality: 50
-  allowsAlphaSplitting: 0
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
-  buildTargetSettings: []
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
   spriteSheet:
+    serializedVersion: 2
     sprites:
-    - name: grotto-tiles_0
+    - serializedVersion: 2
+      name: grotto-tiles_0
       rect:
         serializedVersion: 2
         x: 0
@@ -101,7 +124,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_1
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5b730c462454180bb67ed00ff6b974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_1
       rect:
         serializedVersion: 2
         x: 16
@@ -112,7 +144,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_2
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e23232d7d054caf9cadd699134aa0f
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_2
       rect:
         serializedVersion: 2
         x: 32
@@ -123,7 +164,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_3
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9167ec00ade32407890db1b98a3c3f66
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_3
       rect:
         serializedVersion: 2
         x: 48
@@ -134,7 +184,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_4
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9cf42496bf84e59a0e0cdc9ce35e18
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_4
       rect:
         serializedVersion: 2
         x: 64
@@ -145,7 +204,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_5
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c890a1cd3bc9b45ff8a5cb6846865ae8
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_5
       rect:
         serializedVersion: 2
         x: 80
@@ -156,7 +224,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_6
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cf479a966474ca49d3714231fc0c03
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_6
       rect:
         serializedVersion: 2
         x: 96
@@ -167,7 +244,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_7
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680de0b11b44d4054bb1c219ba05cc7d
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_7
       rect:
         serializedVersion: 2
         x: 112
@@ -178,7 +264,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_8
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd5e0fbddaf74e3c87c1a9cd1c170b0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_8
       rect:
         serializedVersion: 2
         x: 0
@@ -189,7 +284,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_9
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1066371c37ba941faba6eb597ad3b157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_9
       rect:
         serializedVersion: 2
         x: 16
@@ -200,7 +304,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_10
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cf6650ed66249e489acdd41813f447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_10
       rect:
         serializedVersion: 2
         x: 32
@@ -211,7 +324,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_11
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5fcf494dad04b0fb247188ea113914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_11
       rect:
         serializedVersion: 2
         x: 48
@@ -222,7 +344,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_12
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbc4821ac8c8476298967a745d1ab58
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_12
       rect:
         serializedVersion: 2
         x: 64
@@ -233,7 +364,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_13
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29c04a0b8c874f1180a445fd29e9bb4
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_13
       rect:
         serializedVersion: 2
         x: 80
@@ -244,7 +384,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_14
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d136ee6862a9455f9dcdcb97d6b169a
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_14
       rect:
         serializedVersion: 2
         x: 96
@@ -255,7 +404,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_15
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1d5e6b50b2f4539bd198d55f7ed61d
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_15
       rect:
         serializedVersion: 2
         x: 112
@@ -266,7 +424,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_16
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6ddc99c1166405ea3e7eb91aed848d
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_16
       rect:
         serializedVersion: 2
         x: 0
@@ -277,7 +444,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_17
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11761cef990246948c42a215247025f
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_17
       rect:
         serializedVersion: 2
         x: 16
@@ -288,7 +464,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_18
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02723c4aff73641a3abc025065b30bc6
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_18
       rect:
         serializedVersion: 2
         x: 32
@@ -299,7 +484,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_19
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d46f89ce6be46159eb91aa4f54e457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_19
       rect:
         serializedVersion: 2
         x: 48
@@ -310,7 +504,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_20
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a98b6a1cfc594ff38d1814fe0c05243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_20
       rect:
         serializedVersion: 2
         x: 64
@@ -321,7 +524,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_21
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447666dbe1ffe497f82a17414c512f52
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_21
       rect:
         serializedVersion: 2
         x: 80
@@ -332,7 +544,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_22
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19df95159c1446f1a13b28ef2d612f0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_22
       rect:
         serializedVersion: 2
         x: 96
@@ -343,7 +564,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_23
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeee1b1eaebfc41d3964d499c7698be3
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_23
       rect:
         serializedVersion: 2
         x: 112
@@ -354,7 +584,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_24
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d099f86eae5a14677bd079ee1aaa6ab5
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_24
       rect:
         serializedVersion: 2
         x: 0
@@ -365,7 +604,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_25
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cf7e327135f4b8e9381ada79ce47a0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_25
       rect:
         serializedVersion: 2
         x: 16
@@ -376,7 +624,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_26
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0bab39ed71b4d94b11357fa96a4a05
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_26
       rect:
         serializedVersion: 2
         x: 32
@@ -387,7 +644,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_27
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce19dd9704ee4353aedb6d9ae98f0d9
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_27
       rect:
         serializedVersion: 2
         x: 48
@@ -398,7 +664,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_28
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb321ebdec6f429bab5f35937fa8c8c
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_28
       rect:
         serializedVersion: 2
         x: 64
@@ -409,7 +684,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_29
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe626ce3ed4c46db87d7b99c4181a90
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_29
       rect:
         serializedVersion: 2
         x: 80
@@ -420,7 +704,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_30
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52db67082ec1431c8105152f3bf0611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_30
       rect:
         serializedVersion: 2
         x: 96
@@ -431,7 +724,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_31
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a38c9f4a2fd47aead4a6002eef923c
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_31
       rect:
         serializedVersion: 2
         x: 112
@@ -442,7 +744,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_32
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b01dee5eb8248d8a5aedfc5ed7b23b
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_32
       rect:
         serializedVersion: 2
         x: 0
@@ -453,7 +764,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_33
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af5923bd0684a12bb26e7a8fb9eab4
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_33
       rect:
         serializedVersion: 2
         x: 16
@@ -464,7 +784,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_34
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d37462c02e9f4851b803bf156769ff4
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_34
       rect:
         serializedVersion: 2
         x: 32
@@ -475,7 +804,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_35
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efc2c72f5bbc4f07a4acb461c3ffa0f
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_35
       rect:
         serializedVersion: 2
         x: 48
@@ -486,7 +824,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_36
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f45954e01046a0a3cb60b6ee5e034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_36
       rect:
         serializedVersion: 2
         x: 64
@@ -497,7 +844,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_37
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986e6029c91584e0cb9333520f7606db
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_37
       rect:
         serializedVersion: 2
         x: 80
@@ -508,7 +864,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_38
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2d0d0abc33e4b32a766c203409c60a
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_38
       rect:
         serializedVersion: 2
         x: 96
@@ -519,7 +884,16 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
-    - name: grotto-tiles_39
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8b0931cd2834c82a0b8397a795dbe0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grotto-tiles_39
       rect:
         serializedVersion: 2
         x: 112
@@ -530,8 +904,25 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583e81a5ebc2b4051afc165c5e7bc5fb
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
   spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
