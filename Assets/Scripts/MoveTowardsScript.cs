@@ -195,4 +195,37 @@ public class MoveTowardsScript : MonoBehaviour {
 		StartMovingTowards(true);
 	}
 
+    //avoid call it after object has been destroyied
+    private void OnDestroy()
+    {
+		CancelInvoke("CheckPositions");
+    }
+
+    public void CancelMovement()
+    {
+		startMoveTowards = false;
+		reachedTarget = true;
+    }
+
+    //restart movement
+    public void RestartMovement()
+    {
+		if (delay > 0f)
+		{
+			StartCoroutine(Restart(delay));
+		}
+		else
+		{
+			StartCoroutine(Restart(0f));
+		}
+	}
+
+    IEnumerator Restart(float theDelay)
+    {
+		yield return new WaitForSeconds(theDelay);
+		CheckPositions();
+		reachedTarget = false;
+		StartMovingTowards(true);
+	}
+
 }

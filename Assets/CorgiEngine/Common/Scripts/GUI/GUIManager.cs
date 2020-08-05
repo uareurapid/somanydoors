@@ -169,7 +169,11 @@ namespace MoreMountains.CorgiEngine
 	        { 
 	    		PauseScreen.SetActive(state);
 				if (EventSystem.current == null) {
-					current.sendNavigationEvents=true;
+                    if(current!=null)
+                    {
+						current.sendNavigationEvents = true;
+					}
+					
 				}
 				else {
 					EventSystem.current.sendNavigationEvents=true;

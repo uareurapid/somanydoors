@@ -31,6 +31,8 @@ TagManager:
   - NiceText
   - StartDoor
   - Destroyable
+  - GhostDevil
+  - DeadlyTrapContainer
   layers:
   - Default
   - TransparentFX
@@ -59,7 +61,7 @@ TagManager:
   - Invulnerable
   - PlatformsPlayerOnly
   - ExplosionLayer
-  - 
+  - Doors
   - 
   - 
   - 

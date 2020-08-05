@@ -120,10 +120,6 @@ public class HealthManager : MonoBehaviour {
 
 	public void incrementWrongPathCounter(){
 		numWrongPaths += 1;
-		if(numWrongPaths == maxWrongPaths) {
-			TakeOneLife();
-			ResetWrongPaths();
-		}
 	}
 
 	public int getRemainingNumWrongPaths() {
@@ -133,6 +129,7 @@ public class HealthManager : MonoBehaviour {
 		if(remaining < 0) {
 			remaining = 0;
 		}
+		Debug.Log("REMAINING: " + remaining);
 		return remaining;
 	}
 

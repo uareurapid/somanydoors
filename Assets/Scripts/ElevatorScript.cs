@@ -56,7 +56,7 @@ public class ElevatorScript : MonoBehaviour {
 
 	}
 
-		Debug.Log("is moving ? " + isMoving);
+	//	Debug.Log("is moving ? " + isMoving);
 
 	initialPosition = currentPosition;	
 		

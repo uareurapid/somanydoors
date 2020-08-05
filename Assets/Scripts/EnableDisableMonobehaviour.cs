@@ -23,7 +23,7 @@ public class EnableDisableMonobehaviour : MonoBehaviour, ResetBehaviourScript {
 	  isEnabled = (behaviour!=null && behaviour.enabled);
 	  originalStatus = isEnabled;
 
-		Debug.Log("is ENABLED: -----> " + isEnabled + " this->" + gameObject.name);
+		//Debug.Log("is ENABLED: -----> " + isEnabled + " this->" + gameObject.name);
 	  //we wanto to reset the MonoBehaviour to the original status as well 
 	  //the monobehaviour script must the the 1st on the list if the object has multiple scripts attached
 	  LevelManager.Instance.AddResetableBehaviourObject(this);

@@ -37,7 +37,7 @@ public class ObjectDeactivator : MonoBehaviour {
 
 	}
 
-	void PerformEnterActions() {
+	public void PerformEnterActions() {
 	    /*if(GetComponent<SwitchAnimation>()!=null) {
 	      GetComponent<SwitchAnimation>().Activate();
 	    }*/

@@ -460,7 +460,7 @@ namespace MoreMountains.CorgiEngine
 			} 
 			else
 			{
-
+				Debug.Log("########## WILL KILL PLAYER#############");
 
 				// we kill the character
 				SoundEffectsHelper.Instance.PlayHitDeadSound();
@@ -499,12 +499,14 @@ namespace MoreMountains.CorgiEngine
 		}
 
 		public void RespawnPlayer() {
-
+			Debug.Log("############################ RESPAWN PLAYER CALLED #########################");
 			bool stillAlive = isPlayerStillAlive();
 			if (Players.Count < 2 && stillAlive)
 			{
 				StartCoroutine (SoloModeRestart ());
 			}
+
+            
 		}
 		/// <summary>
 		/// Checks if the player is still alive.
@@ -551,6 +553,7 @@ namespace MoreMountains.CorgiEngine
 			MMEventManager.TriggerEvent(new CorgiEngineEvent(CorgiEngineEventTypes.Respawn));
 			//TODO MODIFIED
 			Camera.main.GetComponent<ScreenTransitionImageEffect>().OpenOut();
+
 		}
 
 		//enable all children on respawn
@@ -639,6 +642,30 @@ namespace MoreMountains.CorgiEngine
 					
 				}
 		    }
+
+			//reset deadly trap (not the position, but the animations inside, if any)
+			GameObject deadlyTrapContainer = GameObject.FindGameObjectWithTag("DeadlyTrapContainer");
+            if(deadlyTrapContainer!=null)
+            {
+				ObjectDeactivator particlesDeactivator = deadlyTrapContainer.GetComponentInChildren<ObjectDeactivator>();
+                if(particlesDeactivator!=null)
+                {
+					particlesDeactivator.PerformEnterActions();
+
+				}
+            }
+
+			//reset the ghost devil guardian of the level
+			GameObject ghost = GameObject.FindGameObjectWithTag("GhostDevil");
+			if (ghost != null)
+			{
+				Debug.Log("############################### FOUND GHOST ########################");
+				ghost.GetComponent<GhostScript>().ResetGhost();
+			}
+			else
+			{
+				Debug.Log("############################### DID NOT FOUND GHOST ########################");
+			}
 		}
 
 		public void DestroyAllDestroyables() {

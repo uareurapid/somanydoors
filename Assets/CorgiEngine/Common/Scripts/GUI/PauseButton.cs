@@ -12,6 +12,7 @@ namespace MoreMountains.CorgiEngine
 		/// Puts the game on pause
 	    public virtual void PauseButtonAction()
 	    {
+			Debug.Log("PauseButtonAction clicked");
 			// we trigger a Pause event for the GameManager and other classes that could be listening to it too
 			MMEventManager.TriggerEvent (new CorgiEngineEvent (CorgiEngineEventTypes.Pause));
 	    }	
