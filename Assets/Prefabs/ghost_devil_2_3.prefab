@@ -127,7 +127,7 @@ MonoBehaviour:
   destroyWhenReach: 0
   allowManualMovement: 0
   isVerticalMovent: 0
-  delay: 120
+  delay: 180
   objectInCanvasUI: 0
   secondTarget: {fileID: 0}
   goBackAndFourth: 0

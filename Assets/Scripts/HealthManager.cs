@@ -12,8 +12,8 @@ public class HealthManager : MonoBehaviour {
 	public GameObject SecondaryUICamera;
 
 	public int maxWrongPaths = 10;
-	private const int MAX_NUM_LIFES = 3;
-	public int numLifes = 3;
+	private const int MAX_NUM_LIFES = 5;
+	public int numLifes = 5;
 
 	private int numWrongPaths = 0;
 	private bool isDying = false;
@@ -86,18 +86,38 @@ public class HealthManager : MonoBehaviour {
 				image.enabled = true;
 			}
 		}
-		else if(numLifes == MAX_NUM_LIFES - 1) { //2
+		else if(numLifes == MAX_NUM_LIFES - 1) { //4
+			life[0].enabled = true;
+			life[1].enabled = true;
+			life[2].enabled = true;
+			life[3].enabled = true;
+			life[4].enabled = false;
+		}
+		else if(numLifes == 3) {
+
+			life[0].enabled = true;
+			life[1].enabled = true;
+			life[2].enabled = true;
+			life[3].enabled = false;
+			life[4].enabled = false;
+		}
+		else if (numLifes == 2)
+		{
+
 			life[0].enabled = true;
 			life[1].enabled = true;
 			life[2].enabled = false;
-
-			Debug.Log("NUM LIFES IS: " + life[2].enabled);
+			life[3].enabled = false;
+			life[4].enabled = false;
 		}
-		else if(numLifes == 1) {
+		else if (numLifes == 1)
+		{
 
 			life[0].enabled = true;
 			life[1].enabled = false;
 			life[2].enabled = false;
+			life[3].enabled = false;
+			life[4].enabled = false;
 		}
 		else {
 			//0
