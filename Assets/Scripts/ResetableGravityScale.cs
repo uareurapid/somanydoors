@@ -9,8 +9,13 @@ public class ResetableGravityScale : MonoBehaviour,ResetBehaviourScript {
 	private bool isVisible;
 	// Use this for initialization
 	void Start () {
-	  initialGravityScale = GetComponent<Rigidbody2D>().gravityScale;
-	  LevelManager.Instance.AddResetableBehaviourObject(this);
+		Rigidbody2D body = GetComponent<Rigidbody2D>();
+        if(body!=null)
+        {
+			initialGravityScale = GetComponent<Rigidbody2D>().gravityScale;
+			LevelManager.Instance.AddResetableBehaviourObject(this);
+		}
+	  
 	}
 	
 	// Update is called once per frame
@@ -19,7 +24,12 @@ public class ResetableGravityScale : MonoBehaviour,ResetBehaviourScript {
 	}
 
 	public void ResetOriginalBehaviour() {
-		GetComponent<Rigidbody2D>().gravityScale = initialGravityScale;
+		Rigidbody2D body = GetComponent<Rigidbody2D>();
+		if (body != null)
+		{
+			GetComponent<Rigidbody2D>().gravityScale = initialGravityScale;
+		}
+			
 	}
 
 	void OnBecameVisible() {

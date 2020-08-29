@@ -1606,7 +1606,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Credits >
+  m_Text: Level Selection >
 --- !u!222 &968187255
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2044,7 +2044,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d042072253d11428147ba0d074fa39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  LevelName: The Ruins
+  LevelName: LevelSelection
   locked: 0
   lockedImage: {fileID: 0}
   unlockedImage: {fileID: 0}
