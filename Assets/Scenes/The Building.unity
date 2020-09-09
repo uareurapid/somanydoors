@@ -17248,7 +17248,7 @@ MonoBehaviour:
   ProgressBarSpeed: 3
   ExitFadeDuration: 1
   LoadCompleteDelay: 0.5
-  loadOnStart: 1
+  loadOnStart: 0
 --- !u!1001 &1791379986
 PrefabInstance:
   m_ObjectHideFlags: 0
